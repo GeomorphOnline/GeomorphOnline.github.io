@@ -59,7 +59,7 @@ curved hilltop.
 <link rel="stylesheet"
       href="{{ '/exercises/apps/artesian-embed.css' | relative_url }}?v=f6188e3a">
 <iframe src="{{ '/exercises/apps/lem_panel.html' | relative_url }}" data-artesian data-design-width="900" scrolling="no"
-        height="1330" title="Landscape-evolution model: uplift, stream power, and hillslope diffusion"></iframe>
+        height="1350" title="Landscape-evolution model: uplift, stream power, and hillslope diffusion"></iframe>
 <script src="{{ '/exercises/apps/artesian-embed.js' | relative_url }}?v=5558fdc9"></script>
 
 **The first load takes 10–30 seconds** while your browser downloads the Python
@@ -110,7 +110,7 @@ checkbox's own color:
 |---|---|
 | channel–hillslope transition | the line $\nabla^2 z = 0$ over the whole map |
 | ridgelines | the ridges between the streams that drain at least 0.04 km² |
-| channels | every channel. A channel starts where 1600 m² drain to it, and no higher than its transition |
+| channels | every channel. A channel starts where the stream cuts down at least as fast as the soil creeps away, $K A^m S \geq -D \nabla^2 z$, and where the ground slopes in toward it from both sides, so that creep across the stream brings in soil at half the uplift rate or more |
 
 The channels can be colored, and a halo then marks the chosen stream. The
 coloring can be chosen before the channels are drawn:
