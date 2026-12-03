@@ -26,7 +26,7 @@ async function startApplication() {
   try {
     await self.pyodide.runPythonAsync(`
       import micropip
-      await micropip.install(['bokeh-3.9.2-py3-none-any.whl', 'panel-1.9.4-py3-none-any.whl', 'pyodide-http', 'infiniteslope-0.1.0.dev0-py3-none-any.whl', 'artesian-0.1.0.dev0-py3-none-any.whl', 'numpy']);
+      await micropip.install(['bokeh-3.9.2-py3-none-any.whl', 'panel-1.9.4-py3-none-any.whl', 'pyodide-http', 'infiniteslope-0.1.0.dev0-py3-none-any.whl', 'artesian-0.1.0.dev0-py3-none-any.whl', 'numpy', 'panel-material-ui==0.16.2']);
     `);
   } catch(e) {
     console.log(e)
