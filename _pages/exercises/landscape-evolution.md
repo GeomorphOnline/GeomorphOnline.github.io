@@ -28,23 +28,23 @@ and [bedrock-river incision](/exercises/bedrock-river-erosion/) and adding in
 tectonic uplift, we can derive a straightforward and broadly-used expression for
 [landscape evolution](/landscape-evolution/base_equation/):
 
-$$ \frac{\partial z}{\partial t} = U - K A^m S^n + D \nabla^2 z $$
+$$ \frac{\partial z}{\partial t} = \dot{U} - K A^m S^n + D \nabla^2 z $$
 
-Rock rises at $U$. Streams remove it at a rate set by drainage area $A$ and
+Rock rises at $\dot{U}$. Streams remove it at a rate set by drainage area $A$ and
 slope $S$, with erodibility $K$. Hillslopes remove it at a rate set by the
 curvature of the surface, $\nabla^2 z$, with diffusivity $D$.
 
 Uplift increases slope; slope increases erosion. A
 [steady-state landscape](/landscape-evolution/steady_state/) develops under
 constant uplift, in which the rate of rock uplift equals the rate of erosion of
-the landscape. In a stream, $U = K A^m S^n$: uplift produces steep rivers. On a
-hilltop, $U = -D \nabla^2 z$: a higher uplift rate will produce a more sharply
+the landscape. In a stream, $\dot{U} = K A^m S^n$: uplift produces steep rivers. On a
+hilltop, $\dot{U} = -D \nabla^2 z$: a higher uplift rate will produce a more sharply
 curved hilltop.
 
 The model on this page takes the larger of the two erosion terms at each
 point, and not their sum:
 
-$$ \frac{\partial z}{\partial t} = U - \max\left(K A^m S^n,\; -D \nabla^2 z\right) $$
+$$ \frac{\partial z}{\partial t} = \dot{U} - \max\left(K A^m S^n,\; -D \nabla^2 z\right) $$
 
 Each point is then stream or hillslope, and the two steady-state balances above
 hold exactly.
@@ -89,7 +89,7 @@ stream and press and hold for the hillcrest.
 
 | | |
 |---|---|
-| $U$ | rock uplift rate, the same everywhere on the block |
+| $\dot{U}$ | rock uplift rate, the same everywhere on the block |
 | $K$ | erodibility. With $m = 0.5$ and $n = 1$ its units are 1/yr |
 | $D$ | hillslope diffusivity, the $k_\mathrm{hs}$ of [the hillslope exercise](/exercises/hillslope-creep/) |
 
@@ -154,14 +154,14 @@ distance from the crest, elevation, drainage area, and curvature.
 With the sum, the hillslope term lowers the surface where it is convex and
 raises it where it is concave: soil that reaches a valley floor is deposited
 there, and the stream removes it along with the rock that rises beneath it. A
-steady stream then holds $K A^m S^n = U + D \nabla^2 z$, and is steeper than
-$U = K A^m S^n$ gives. With the larger term, nothing is deposited, and a
-steady stream holds $U = K A^m S^n$.
+steady stream then holds $K A^m S^n = \dot{U} + D \nabla^2 z$, and is steeper than
+$\dot{U} = K A^m S^n$ gives. With the larger term, nothing is deposited, and a
+steady stream holds $\dot{U} = K A^m S^n$.
 
 ## What this model will not do
 
 **Uplift is uniform and base level is fixed.** The south edge stays at zero
-elevation and every other node rises at $U$. There are no faults and no tilting.
+elevation and every other node rises at $\dot{U}$. There are no faults and no tilting.
 
 ## Under the hood
 
