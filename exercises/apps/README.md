@@ -17,7 +17,7 @@ To rebuild, or to add another:
 pip install artesian
 artesian build path/to/your_app.py -o exercises/apps \
     -p path/to/model -p path/to/artesian \
-    -r numpy --strip-wheels --strip-vendored
+    -r numpy -r "panel-material-ui==0.16.2" --strip-wheels --strip-vendored
 ```
 
 **`-p` is `append`, and an app that imports `artesian.live` needs TWO of
@@ -177,6 +177,27 @@ have is exactly the trap described in the section above, and the reason the
 GRLP demo once shipped a dirty working tree under a release version. If you
 rebuild these apps *without* `--strip-wheels`, a fresh 30.33 MB `panel` wheel
 will replace this one and the saving is silently lost.
+
+## panel-material-ui is pinned in every install list
+
+panel 1.9.4 asks for `panel-material-ui>=0.10.0`, and the browser resolves that
+from PyPI on every load. Version 0.17.0, uploaded 2026-11-25, requires
+`bokeh>=3.10.0` and `panel>=1.10.0`, so that micropip failed and every app here
+showed `ModuleNotFoundError: No module named 'panel'` in place of its plots
+from that day on. Each `*_panel.js` therefore names
+`'panel-material-ui==0.16.2'` in its `micropip.install` list.
+
+`lem_panel` got the pin by a rebuild with `-r "panel-material-ui==0.16.2"` on
+2026-12-03. The other six (`corestone`, `drlp`, `grlp`, `hillcreep`,
+`infiniteslope`, `scarp`) got it the same day by adding that one entry to the
+install list in the compiled script, with no rebuild: their model wheels, their
+versions, and their pages are the ones in the provenance tables below. A
+rebuild with the command at the top of this file writes the same entry. All
+six were loaded in headless Chrome before and after: none drew within 240 s
+before, and each drew in 22 to 33 s on localhost after.
+
+The pin goes when panel and bokeh are upgraded together, which is a deliberate
+act (see above).
 
 ## Provenance
 
