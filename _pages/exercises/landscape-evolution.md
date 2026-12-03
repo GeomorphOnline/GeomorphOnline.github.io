@@ -41,6 +41,14 @@ the landscape. In a stream, $U = K A^m S^n$: uplift produces steep rivers. On a
 hilltop, $U = -D \nabla^2 z$: a higher uplift rate will produce a more sharply
 curved hilltop.
 
+The model on this page takes the larger of the two erosion terms at each
+point, and not their sum:
+
+$$ \frac{\partial z}{\partial t} = U - \max\left(K A^m S^n,\; -D \nabla^2 z\right) $$
+
+Each point is then stream or hillslope, and the two steady-state balances above
+hold exactly.
+
 <!--
   The stylesheet is not optional and must come first. The script cannot size a
   frame whose document has not loaded, and this demo pulls about 67 MB of
@@ -59,7 +67,7 @@ curved hilltop.
 <link rel="stylesheet"
       href="{{ '/exercises/apps/artesian-embed.css' | relative_url }}?v=f6188e3a">
 <iframe src="{{ '/exercises/apps/lem_panel.html' | relative_url }}" data-artesian data-design-width="900" scrolling="no"
-        height="1350" title="Landscape-evolution model: uplift, stream power, and hillslope diffusion"></iframe>
+        height="1375" title="Landscape-evolution model: uplift, stream power, and hillslope diffusion"></iframe>
 <script src="{{ '/exercises/apps/artesian-embed.js' | relative_url }}?v=5558fdc9"></script>
 
 **The first load takes 10–30 seconds** while your browser downloads the Python
@@ -100,17 +108,17 @@ water leaves to the south.
 | slope–area | the slope at each node of that stream against its drainage area, on logarithmic axes |
 
 The open circle on the map, the long profile, and the slope–area plot is the
-channel–hillslope transition: the first point down the stream where the surface
-is not convex ($\nabla^2 z \geq 0$).
+channel–hillslope transition, or channel head: the first point down the stream
+where the stream term is the larger, $K A^m S \geq -D \nabla^2 z$.
 
 The checkboxes above the map each draw a set of lines on it, in the
 checkbox's own color:
 
 | | |
 |---|---|
-| channel–hillslope transition | the line $\nabla^2 z = 0$ over the whole map |
+| channel–hillslope transition | the line along which the two terms are equal, $K A^m S = -D \nabla^2 z$, over the whole map |
 | ridgelines | the ridges between the streams that drain at least 0.04 km² |
-| channels | every channel. A channel starts where the stream cuts down at least as fast as the soil creeps away, $K A^m S \geq -D \nabla^2 z$, and where the ground slopes in toward it from both sides, so that creep across the stream brings in soil at half the uplift rate or more |
+| channels | every channel. A channel starts where the stream term is the larger, $K A^m S \geq -D \nabla^2 z$ |
 
 The channels can be colored, and a halo then marks the chosen stream. The
 coloring can be chosen before the channels are drawn:
@@ -141,13 +149,14 @@ over the map to read elevation, drainage area, and curvature $\nabla^2 z$,
 which is negative on a hilltop. Hover over a node on the hillslope to read its
 distance from the crest, elevation, drainage area, and curvature.
 
-## Soil in the valleys
+## The larger term and the sum
 
-The hillslope term lowers the surface where it is convex and raises it where
-it is concave: soil that reaches a valley floor is deposited there, and the
-stream removes it along with the rock that rises beneath it. A steady stream
-holds $K A^m S^n = U + D \nabla^2 z$, and is steeper than $U = K A^m S^n$
-gives.
+With the sum, the hillslope term lowers the surface where it is convex and
+raises it where it is concave: soil that reaches a valley floor is deposited
+there, and the stream removes it along with the rock that rises beneath it. A
+steady stream then holds $K A^m S^n = U + D \nabla^2 z$, and is steeper than
+$U = K A^m S^n$ gives. With the larger term, nothing is deposited, and a
+steady stream holds $U = K A^m S^n$.
 
 ## What this model will not do
 
@@ -160,9 +169,10 @@ The model is built from [Landlab](https://github.com/landlab/landlab)
 components. `FlowAccumulator` sends the water at each node to the steepest of
 its eight neighbors and adds up the drainage area. `FastscapeEroder` solves
 stream-power incision implicitly, from the outlet upstream (Braun and Willett,
-2013). `LinearDiffuser` takes the hillslope term. Each frame does four things in order:
-it uplifts the block, diffuses the hillslopes, routes the water, and incises
-the streams.
+2013). `LinearDiffuser` takes the hillslope term. Each frame routes the water
+and then takes ten steps or more. In each step the block is uplifted, the
+hillslope term and the stream term are each applied to that surface, and every
+point keeps the lower of the two results.
 
 The whole thing runs in your browser: Landlab compiled to WebAssembly, on a page
 built by [artesian](https://github.com/MNiMORPH/artesian). There is no server.
