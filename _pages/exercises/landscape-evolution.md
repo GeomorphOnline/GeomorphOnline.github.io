@@ -145,9 +145,10 @@ higher line is the steeper reach.
 Hover over a node on the long profile to read its downstream distance,
 elevation, drainage area, and slope. Hover over a point on the slope–area plot
 to read the same node's drainage area, slope, and downstream distance. Hover
-over the map to read elevation, drainage area, and curvature $\nabla^2 z$,
-which is negative on a hilltop. Hover over a node on the hillslope to read its
-distance from the crest, elevation, drainage area, and curvature.
+over the map to read elevation, drainage area, slope, and curvature
+$\nabla^2 z$, which is negative on a hilltop. Hover over a node on the
+hillslope to read its distance from the crest, elevation, drainage area,
+slope, and curvature.
 
 ## The larger term and the sum
 
