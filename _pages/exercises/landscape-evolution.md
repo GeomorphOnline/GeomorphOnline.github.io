@@ -109,7 +109,7 @@ water leaves to the south.
 
 The open circle on the map, the long profile, and the slope–area plot is the
 channel–hillslope transition, or channel head: the first point down the stream
-where the stream term is the larger, $K A^m S \geq -D \nabla^2 z$.
+where the fluvial erosion term is the larger, $K A^m S \geq -D \nabla^2 z$.
 
 The checkboxes above the map each draw a set of lines on it, in the
 checkbox's own color:
@@ -118,7 +118,7 @@ checkbox's own color:
 |---|---|
 | channel–hillslope transition | the line along which the two terms are equal, $K A^m S = -D \nabla^2 z$, over the whole map |
 | ridgelines | the ridges between the streams that drain at least 0.04 km² |
-| channels | every channel. A channel starts where the stream term is the larger, $K A^m S \geq -D \nabla^2 z$ |
+| channels | every channel. A channel starts where the fluvial erosion term is the larger, $K A^m S \geq -D \nabla^2 z$ |
 
 The channels can be colored, and a halo then marks the chosen stream. The
 coloring can be chosen before the channels are drawn:
@@ -152,7 +152,7 @@ slope, and curvature.
 
 ## The larger term and the sum
 
-With the sum, the hillslope term lowers the surface where it is convex and
+With the sum, the hillslope erosion term lowers the surface where it is convex and
 raises it where it is concave: soil that reaches a valley floor is deposited
 there, and the stream removes it along with the rock that rises beneath it. A
 steady stream then holds $K A^m S^n = \dot{U} + D \nabla^2 z$, and is steeper than
@@ -170,9 +170,9 @@ The model is built from [Landlab](https://github.com/landlab/landlab)
 components. `FlowAccumulator` sends the water at each node to the steepest of
 its eight neighbors and adds up the drainage area. `FastscapeEroder` solves
 stream-power incision implicitly, from the outlet upstream (Braun and Willett,
-2013). `LinearDiffuser` takes the hillslope term. Each frame routes the water
+2013). `LinearDiffuser` takes the hillslope erosion term. Each frame routes the water
 and then takes ten steps or more. In each step the block is uplifted, the
-hillslope term and the stream term are each applied to that surface, and every
+hillslope erosion term and the fluvial erosion term are each applied to that surface, and every
 point keeps the lower of the two results.
 
 The whole thing runs in your browser: Landlab compiled to WebAssembly, on a page
