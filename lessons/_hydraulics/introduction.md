@@ -18,7 +18,7 @@ author_profile: true
 
 ## Open-channel flow
 
-Rivers are open channels, meaning that they have a closed bottom and sides, but are open to the air at the surface. Where do you think that their flow moves the fastest? How might this relate to the roughness along their edges and their overall shape? And how do they move sediment and reshape their banks and beds -- the purview of *fluvial* geomorphology? These first few videos will give you a bit of an idea of these systems and how we think about them.
+Rivers are open channels, meaning that they have a closed bottom and sides, but are open to the air at the surface. This top surface is called a *free surface*: it is at atmospheric pressure, and it can rise and fall. Where do you think that their flow moves the fastest? How might this relate to the roughness along their edges and their overall shape? And how do they move sediment and reshape their banks and beds -- the purview of *fluvial* geomorphology? These first few videos will give you a bit of an idea of these systems and how we think about them.
 
 ## Videos
 
