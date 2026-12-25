@@ -21,7 +21,7 @@ Even though this video looks like it was cut by a 16-year-old, it is the most in
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/NjypOcYGuQ4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Light Distance and Ranging (LiDAR)
+## Light Detection and Ranging (LiDAR)
 
 Laser scans, primarily from airborne platforms (as described in the video from the National Ecological Observatory Network, NEON) is the best way to create high-resolution (~1 m horizontal grid spacing) maps of the land surface. Pardon the 3rd-grade humor in the video: its description of the technology and its applications is very accurate.
 
