@@ -106,6 +106,8 @@ The **steepness index** increases with uplift rate and decreases with erodibilit
 
 $$k_s = \left(\frac{U}{K}\right)^{1/n}$$
 
+Because $$A$$ has units of m<sup>2</sup>, $$k_s$$ has units of m<sup>2θ</sup>, so steepness indices can be compared only between rivers fit with the same concavity. Geomorphologists therefore fix $$\theta$$ at a reference value (often 0.45) and compute a *normalized steepness index*, $$k_{sn}$$.
+
 Therefore, at steady state, we expect **knickpoints**, steep zones in rivers, to occur where **rocks are hard** and/or **tectonic uplift is fast**. Knickpoints can also form after a change in uplift rate or base level, and then migrate upstream.
 
 If we also have a geological map, we can control for the effects of lithology, and thereby relate river-profile shapes to rates of tectonic uplift.
