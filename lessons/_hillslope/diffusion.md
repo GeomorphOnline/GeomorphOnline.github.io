@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*Balancing and conserving mass is the key to link discharge of mobile hillslope material to landscape form.*
+*A slope-dependent transport law, combined with conservation of mass, gives the diffusion equation.*
 
 ## Learning Goals
 
