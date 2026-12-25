@@ -35,7 +35,7 @@ author_profile: true
 
 A landscape is a collection of features and forms on Earth's surface, which are individually called landforms. As **geomorphologists**, we seek to understand the observed landforms and learn to read the information that they tell us about how a place formed. From this, we can gain knowledge about the underlying processes sculpting Earth's surface and develop predictive models for landscape evolution into the past and future.
 
-For a decent quick overview with some nice images, the [Wikipedia article on landforms](https://en.wikipedia.org/wiki/Landscape) is decent.
+For a decent quick overview with some nice images, the [Wikipedia article on landscapes](https://en.wikipedia.org/wiki/Landscape) is decent.
 
 ## Podcast
 
