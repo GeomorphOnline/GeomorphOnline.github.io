@@ -67,8 +67,8 @@ Soils form following the above factors via these processes
 * **Transformation**
   * Decomposition of primary minerals into secondary minerals
 * **Translocation** = movement of material within the soil
-  * Leaching = movement of dissolved matter via groundwater in a soil
-  * Leaching from upper soil units into deeper soil units (can carry materials down via water that changes pH, gas content, and redox as the water evaporates).
+  * Leaching = movement of dissolved matter by water percolating through a soil
+  * Leaching from upper soil units into deeper soil units (can carry materials down, where they precipitate again as the water's pH, gas content, or redox state changes, or as the water evaporates).
   * Leaching from parent material or organic matter.
 
 
