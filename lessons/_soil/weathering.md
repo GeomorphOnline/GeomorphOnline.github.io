@@ -59,7 +59,7 @@ Physical and Chemical Weathering enhance each other
 
 ## Regolith
 
-Weathering of bedrock creates “Regolith” – the layer of weathered material above unweathered bedrock. Regolith is formed *in situ*. The contact between regolith and unweathered bedrock is termed the “weathering front.”
+Weathering of bedrock creates “Regolith” – the layer of weathered material above unweathered bedrock. Regolith produced this way is formed *in situ*; regolith can also be transported and deposited, as are glacial till, river sediment, and loess. The contact between regolith and unweathered bedrock is termed the “weathering front.”
 
 * Regolith production allows for the production of soil and subsequent soil development (*pedogenesis* is the specialized term for soil development: *pedo*: soil, *genesis*: creation)
 * When regolith production outpaces erosion, we call the landscape "transport-limited"

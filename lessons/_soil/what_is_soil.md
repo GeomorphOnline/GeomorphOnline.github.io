@@ -45,7 +45,7 @@ This MinuteEarth piece is a good follow-on from Dave Montgomery's Nobel Conferen
 
 ### Regolith and Parent material
 
-**Regolith** is the broken-down form of the original material -- often bedrock -- present in a landscape or at the base of a *soil profile*.
+**Regolith** is the broken-down form of the original material -- often bedrock -- present in a landscape, from the surface (including the soil) down to unweathered bedrock.
 
 **Parent Material** is the original material from which the regolith is formed. It can be bedrock, wind-blown sediment, glacial till, etc.
 
