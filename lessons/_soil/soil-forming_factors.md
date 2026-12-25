@@ -35,7 +35,7 @@ Dokuchaev identified these factors; Jenny wrote them as an equation, $$S = f(cl,
 
 * **Climate** -- Temperature and moisture (precipitation, humidity)
   * Temperature speeds up or slows down chemical reactions that break down or weather rocks and minerals.
-  * Moisture content determines degree of leaching through soil
+  * The amount of water moving through the soil determines the degree of leaching
 * **Organisms** -- soils chemically altered and physically mixed by:
   * Burrowing animals
   * Growing plant roots
@@ -49,7 +49,7 @@ Dokuchaev identified these factors; Jenny wrote them as an equation, $$S = f(cl,
 * **Parent Material**
   * The chemical composition of original unweathered rock (or till, or wind-blown sediments, or...) influences the mineral content of the soil.
 * **Time**
-  & More time provides more opportunity for the above four factors to form a soil
+  * More time provides more opportunity for the above four factors to form a soil
   * Older soils are more weathered
   * Soil residence time can be reflected in the degree of soil development
 
