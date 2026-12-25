@@ -22,7 +22,9 @@ author_profile: true
 
 For quick reference; see course notes and video for derivation:
 
-$$\bar{u} = \frac{1}{n} h^{2/3} S^{1/2}$$
+$$\bar{u} = \frac{1}{n} R_h^{2/3} S^{1/2} \approx \frac{1}{n} h^{2/3} S^{1/2}$$
+
+(SI units; the approximation holds for channels much wider than they are deep.)
 
 ## Course notes
 
