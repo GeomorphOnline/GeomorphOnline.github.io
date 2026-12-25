@@ -48,7 +48,7 @@ The world's land surface that is not beneath ice or water and is not part of a c
 
 ### Channels
 
-Channels are cut by liquid water and form the conduits through which water, sediment, and dissolved matter drains from landscapes.
+Channels are cut or built by flowing water (and, in steep headwaters, by debris flows), and form the conduits through which water, sediment, and dissolved matter drains from landscapes.
 
 ## Additional Resources
 
