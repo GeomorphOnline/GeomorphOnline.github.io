@@ -78,7 +78,7 @@ Combining these provides the Rouse Number, $$P$$, a dimensionless number providi
 
 $$P = \frac{w_s}{\kappa u_\tau}$$
 
-As the Rouse number becomes higher, the settling velocity wins, and the material turns into bed load. As the Rouse number becomes lower, the material becomes carried as suspended load.
+As the Rouse number becomes higher, the settling velocity wins, and the material turns into bed load. As the Rouse number becomes lower, the material becomes carried as suspended load. Approximate boundaries are: bed load for $$P > 2.5$$; about half suspended for $$1.2 < P < 2.5$$; fully suspended for $$0.8 < P < 1.2$$; and wash load for $$P < 0.8$$.
 
 <br/>
 
