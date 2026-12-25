@@ -98,7 +98,7 @@ $$S = \left(\frac{U}{K}\right)^{1/n} A^{-m/n}$$
 
 The finding here is profound.
 
-The **concavity index** is equal to $$m/n$$, and tells us about these terms in the stream-power erosion law.
+Where $$U$$ and $$K$$ are the same along the whole river, the **concavity index** is equal to $$m/n$$, and tells us about these terms in the stream-power erosion law.
 
 $$\theta = \frac{m}{n}$$
 
@@ -106,7 +106,7 @@ The **steepness index** increases with uplift rate and decreases with erodibilit
 
 $$k_s = \left(\frac{U}{K}\right)^{1/n}$$
 
-Therefore, we expect **knickpoints**, steep zones in rivers, to occur where **rocks are hard** and/or **tectonic uplift is fast**.
+Therefore, at steady state, we expect **knickpoints**, steep zones in rivers, to occur where **rocks are hard** and/or **tectonic uplift is fast**. Knickpoints can also form after a change in uplift rate or base level, and then migrate upstream.
 
 If we also have a geological map, we can control for the effects of lithology, and thereby relate river-profile shapes to rates of tectonic uplift.
 
