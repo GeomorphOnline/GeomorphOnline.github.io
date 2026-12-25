@@ -323,7 +323,7 @@ are closed and the volume is constant to machine precision.
 | | symbol | value | where it came from |
 |---|---|---|---|
 | Creep e-folding depth | $\Delta z_u$ | 0.10 m | **measured.** Hooke's profiles: most motion in the top 5–15 cm of a 40 cm dowel |
-| Surface creep velocity at unit slope | $k_u$ | 0.02 m yr⁻¹ | **measured, via $k_u = u_s/S$.** Hooke's 5 mm yr⁻¹ at the 14° toe slope below |
+| Surface creep velocity at unit slope | $k_u$ | 0.02 m yr⁻¹ | **chosen**, $k_u = u_s/S$, so that the computed 14° toe slope below creeps at 5 mm yr⁻¹, within Hooke's range; his figure gives no slopes |
 | Diffusivity | $k_\mathrm{hs}$ | 0.002 m² yr⁻¹ | **computed**, $= k_u \Delta z_u$. Within the range fitted to real hillslopes |
 | *Scarp:* height | | 5 m | **chosen.** Readable against a 240 m domain and resolved by a 1 m grid |
 | *Scarp:* initial face angle | $\theta$ | 30° | **chosen**, and deliberately outside what creep produces |
