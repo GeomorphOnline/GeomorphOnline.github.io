@@ -57,7 +57,7 @@ Note that this ZIP archive has many files in it! Each contains some data or meta
 
 * Start QGIS.
 * Start a new project.
-* Click on "Project → Properties" to set the Coordinate Reference System (AKA map projection AKA CRS) for the project. For this lab, we will use UTM Zone 15N, as it encompasses this region of southwestern Minnesota.
+* Click on "Project → Properties" to set the Coordinate Reference System (AKA map projection AKA CRS) for the project. For this lab, we will use UTM Zone 15N, as it encompasses this region of southeastern Minnesota.
 ![Set CRS](/assets/images/topobathy/CRS.png)
 
 
