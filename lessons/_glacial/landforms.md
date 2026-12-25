@@ -78,7 +78,7 @@ Glaciers are often comprised of many bodies of ice coming together. These **trib
 ![Hanging Valley](/assets/images/glacial/HangingValley.png)
 >An image of modern tributary glaciers and a hanging valley near Mount Fitz Roy. This valley was once occupied by a glacier and has been carved into the mountain by glacial erosion. What remains today is a higher valley connected to the larger glacial valley below.
 
-Similar to hanging valleys, **cirque** are bowl-like, concave valleys formed by glacial erosion. In the image below we see a cirque filled by a glacier. If the ice were to melt, a cirque valley would be left behind.
+**Cirques** are bowl-like, armchair-shaped hollows with steep headwalls, carved by glacial erosion where a glacier begins at the head of a valley. In the image below we see a cirque filled by a glacier. If the ice were to melt, a cirque valley would be left behind.
 
 The image below also shows a **proglacial lake**: a lake that forms in front of a glacier. This one formed as a glacier advanced into a valley and scoured out a deep depression and then retreated, leaving behind glacial material that acts as a dam, creating a lake behind it. It extends from the front of the glacier to the glacially-formed dam. Other proglacial lakes are dammed by the ice itself, such as Glacial Lake Agassiz, which covered much of northwestern Minnesota.
 
