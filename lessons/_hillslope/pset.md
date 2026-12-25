@@ -223,7 +223,7 @@ Use the following parameters
 * Rock density $$\rho_r$$ = 2840 kg/m$$^3$$ (dolomite)
 * Water density $$\rho_w$$ = 1000 kg/m$$^3$$
 * Porosity $$\lambda_p$$ = 0.2
-* Fractional pore content $$f_w$$ = 0
+* Fraction of the block's thickness that is saturated (below a water table), $$f_w$$ = 0
 * The coefficient of internal friction $$\mu$$ = 0.6
 * The thickness of the landslide block, $$h$$ = 1 meter (roughly known due to the joint spacing in the bedrock)
 
@@ -231,7 +231,7 @@ Don't forget to include units! For a better learning experience (but no extra cr
 
 ### (d) 5 points: Impact of rainfall on landslide hazard
 
-What would happen to your perfectly balanced hillslope from part (c) if the water content in the rock, $$f_w$$, increased? Show your work about which direction it would tip the stress balance. Would it make the hillslope more or less stable?
+What would happen to your perfectly balanced hillslope from part (c) if the water table in the rock rose, so that the saturated fraction of the block, $$f_w$$, increased? Show your work about which direction it would tip the stress balance. Would it make the hillslope more or less stable?
 
 
 
