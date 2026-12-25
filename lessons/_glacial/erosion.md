@@ -101,7 +101,7 @@ With both of these processes bed roughness can alter glacier sliding speed and g
 The ice-bed interface is also important in determining how a glacier will behave because its physical characteristics can dramatically alter ice flow.
 
 ### Cold vs Warm Bed
-A **cold ice-bed interface** does not allow the ice to flow as well, as ice can freeze directly to the bed, causing the ice to be held in place there. This inhibits glacial flow and, as a result, glacial erosion.
+A **cold ice-bed interface** is frozen to its bed, so the ice cannot slide over it. The ice still flows, but only by deforming internally. This inhibits basal sliding and, as a result, glacial erosion.
 
 A **warm ice-bed interface** can allow for subglacial water to build up between the ice and the bed, acting essentially as a lubricant to allow the ice to flow more easily and rapidly. Too much water at the bed will allow the glacier to flow so quickly that erosion is diminished. However, with the right balance of subglacial water, a glacier is able to flow at a pace that maximizes glacial erosion. Subglacial water also plays a major role in a glacier's hydrology (something we won't get into in too much detail here, but a very interesting topic!).
 
