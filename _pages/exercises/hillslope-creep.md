@@ -93,7 +93,7 @@ apart. From the moment it exists, soil creep starts rounding it off.
 
 The scarp starts as a straight face at **30°**, flat above and flat below, with
 the high side on the left — so creep carries material from left to right.
-Thirty degrees is far steeper than creep would ever produce; the fault did not
+Thirty degrees is far steeper than linear creep produces at these settings; the fault did not
 consult the transport law. There are no rivers here and nothing to carry
 material out of the picture, so the scarp's **volume never changes**. It does
 not wear away; it spreads into itself, and what leaves the face lands at its
