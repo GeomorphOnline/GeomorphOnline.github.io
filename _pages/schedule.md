@@ -203,6 +203,8 @@ Surface water and groundwater
 
 ## Week 7: Open-channel hydraulics I
 
+***Oct. 19th***
+
 [**Open-channel flow course notes PDF**](/assets/notes/05_Flow.pdf)
 
 [Introduction to open-channel flow](/hydraulics/introduction)
