@@ -28,7 +28,9 @@ profile respond:
 - **Base level** – raising or lowering the downstream boundary aggrades or
   incises the profile.
 
-These are the three controls of Lane's balance, played out dynamically. Use
+Water and sediment supply are two of the four terms in Lane's balance (grain
+size, the third, is held fixed here), and slope is the fourth, which adjusts to
+them; base level acts on slope from the downstream end. Use
 **Set to equilibrium** to jump to the steady state for the current settings.
 
 ## What to do
