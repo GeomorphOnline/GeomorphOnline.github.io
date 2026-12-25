@@ -77,7 +77,7 @@ In landscapes underlain by bedrock, we use the term "weathering engine" to refer
 This weathering engine moves downwards into the rock as it weathers and removes material from the bottom.
 
 ![The weathering engine](/assets/images/soil/brantley2007-egli-notes.png)
-*Left: here you can see everything from the A (and possible O) horizon on top down to the R (parent material) horizon in the corestone at the bottom. Right: diagram of the weathering engine and weathering-front advance in an erosional portion of the landscape. (Figure from [Brantley, 2007, Elements](https://pubs-geoscienceworld-org.ezp2.lib.umn.edu/msa/elements/article/3/5/307/137740/Crossing-Disciplines-and-Scales-to-Understand-the), as included by Markus Egli in his [course notes on soil formation and weathering](http://www.bodenerosion-alpen.ch/referate/do/m-egli.pdf).)*
+*Left: here you can see everything from the A (and possible O) horizon on top down to the R (bedrock, which here is also the parent material) horizon in the corestone at the bottom. Right: diagram of the weathering engine and weathering-front advance in an erosional portion of the landscape. (Figure from [Brantley et al., 2007, Elements](https://doi.org/10.2113/gselements.3.5.307), as included by Markus Egli in his [course notes on soil formation and weathering](http://www.bodenerosion-alpen.ch/referate/do/m-egli.pdf).)*
 
 ### Depositional regions ("cumulative" soils)
 
