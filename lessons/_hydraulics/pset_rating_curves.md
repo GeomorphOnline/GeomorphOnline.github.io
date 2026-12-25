@@ -148,7 +148,7 @@ Finally, many of the following questions are going to require you to convert dis
 
 ## 3. Flood risk and the flood-frequency curve (20 points)
 
-Based on regional meteorological data, comparisons with nearby streams, and a kindhearted desire to keep the functional form of equations simple, you estimate that the discharge down your river should scale with return period -- the average number of years between two floods of a given magnitude -- as:
+Based on regional meteorological data, comparisons with nearby streams, and a kindhearted desire to keep the functional form of equations simple, you estimate that the discharge down your river should scale with return period -- the average number of years between two floods that equal or exceed a given magnitude -- as:
 
 $$Q = 170 \log_{10}(5 P_R),$$
 
