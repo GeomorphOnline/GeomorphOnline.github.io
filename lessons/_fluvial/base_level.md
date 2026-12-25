@@ -18,7 +18,7 @@ author_profile: true
 
 ## What is base level?
 
-Base level is the elevation of the stream, lake, basin, or ocean into which a river flows. Erosion cannot proceed below this base level.
+Base level is the elevation of the stream, lake, basin, or ocean into which a river flows. A river cannot erode its bed much more than a channel depth below this base level.
 
 * A mainstem river sets local base level for its tributary.
 * A lake or enclosed basin sets base level for the river flowing into it.
