@@ -36,6 +36,8 @@ $$\bar{u} = \frac{1}{\sqrt{C_f}} u_\tau$$
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/rhVyWRdH_Ck" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Note: in this video, I call $$C_f$$ the Darcy--Weisbach friction factor. $$C_f$$ is a dimensionless friction coefficient; the Darcy--Weisbach friction factor itself is $$f = 8 C_f$$, which comes from writing the bed shear stress as $$\tau_b = \rho f \bar{u}^2 / 8$$. So, in its usual form, $$\bar{u} = \sqrt{8/f}\, u_\tau$$.
+
 <br/>
 <br/>
 
