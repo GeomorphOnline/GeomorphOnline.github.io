@@ -43,7 +43,7 @@ This first video provides a good description of fluvial processes from the sourc
 This video is also a good source of information and a better source of video content than I can make, but I need to add a few caveats.
 
 **Erosion:**
-1. "Hydraulic action" -- eroding the banks due to differential pressure between air and water -- is not recognized to occur
+1. "Hydraulic action" as shown -- eroding the banks due to differential pressure between air and water -- is not recognized to occur in rivers, though the force of the flowing water itself does erode loose bank and bed material
 2. An important geomorphic process called "plucking" or "quarrying" -- direct removal of bedrock blocks -- is not included here
 3. Dissolution may be important, but often is not
 
