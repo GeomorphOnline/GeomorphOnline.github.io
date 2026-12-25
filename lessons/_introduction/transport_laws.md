@@ -30,6 +30,8 @@ author_profile: true
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/tufbO1dYhK4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Note: at 6:28, the slide writes the units of discharge, $$Q$$, as length<sup>3</sup>/time $$\equiv$$ L<sup>2</sup>/t. As I say, $$Q$$ has units of L<sup>3</sup>/t; only $$q$$, the discharge per unit width, has units of L<sup>2</sup>/t.
+
 *(I realized after recording this that there's a weird flicker with my desktop icons at the start! Sorry about that, but I sort of liked how I went through these concepts, so I decided to keep it -- will have to replace at some point, but more for style than for content. Thanks for understanding!)*
 
 
