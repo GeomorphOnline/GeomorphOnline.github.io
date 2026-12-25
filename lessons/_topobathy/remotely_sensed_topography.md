@@ -27,7 +27,7 @@ Laser scans, primarily from airborne platforms (as described in the video from t
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EYbhNSUnIdU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Part of this video is about visualizing vegetation with multiple laser returns. Geomorphologists most often use the *last* return, which is the ground-surface return. If ground-cover vegetation is too thick, this return might be above the actual land surface. But most commonly, true ground returns are obtained, and (if the climate is favorable) many LiDAR flights are taken after leaves are down (but before snow is on) to obtain the best-possible set of ground returns.
+Part of this video is about visualizing vegetation with multiple laser returns. Geomorphologists most often use the *last* return, which is usually the ground-surface return; bare-earth elevation models are built from the returns that processing software classifies as ground. If ground-cover vegetation is too thick, this return might be above the actual land surface. But most commonly, true ground returns are obtained, and (if the climate is favorable) many LiDAR flights are taken after leaves are down (but before snow is on) to obtain the best-possible set of ground returns.
 
 Places to download airborne LiDAR data include:
 * [OpenTopography](https://opentopography.org/), which hosts an incredible wealth of research-quality LiDAR data. Their [interactive map download portal](https://portal.opentopography.org/datasets) shows all hosted data sets.
