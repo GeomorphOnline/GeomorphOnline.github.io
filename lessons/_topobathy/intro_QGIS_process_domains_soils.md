@@ -73,7 +73,7 @@ Note that this ZIP archive has many files in it! Each contains some data or meta
 
 ### 5. Add a little color to the DEM
 
-Double-click on “dem_3m_m” in the “Layers” panel.
+Double-click on “dem_1m_m” in the “Layers” panel.
 
 *The window that appears has all of the layer information. It will default to “information”. This gives the size of the raster layer, its projection information, and so forth. If you are interested, take a look at the map projection.*
 
