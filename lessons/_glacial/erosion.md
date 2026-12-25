@@ -66,7 +66,7 @@ Glaciers are, generally, quite large (though that is becoming increasingly not t
 
 Because glaciers are large and because they're on the Earth's surface, gravity acts upon them and causes them to flow. However, you may have noticed that glaciers do not simply slip downhill, leaving no ice behind as they do so. Instead, as glaciers flow, ice closer to the end of the glacier (what we call the **terminus**) melts while, near the top (**head**) of the glacier ongoing snowfall allows for the generation of new glacial ice.
 
-This process, known as **glacier mass balance** is (as the name would imply) a balance between melting (**ablation**) and growing (**accumulation**) ice and allows for the glacier to flow continuously.
+This process, known as **glacier mass balance** is (as the name would imply) a balance between ice losses (**ablation**: melting, calving of icebergs, and sublimation) and gains (**accumulation**, mostly from snowfall). Ice flow carries the surplus from the accumulation zone down to the ablation zone; when gains and losses match, the glacier keeps the same size even though its ice is always moving.
 
 **[This short, very high quality video](https://timeforgeography.co.uk/videos_list/glaciation/glacier-mass-balance/)** gives an overview of glacier mass balance, including accumulation, ablation, and the altitude on the ice where these two processes are equal (what we call the **the Equilibrium Line Altitude (ELA)**).
 
