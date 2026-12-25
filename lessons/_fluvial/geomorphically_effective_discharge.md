@@ -99,7 +99,7 @@ After collecting data for a river over time, it is possible to find how frequent
 
 Note that it is possible to have two 50-year floods that occur in consecutive years, and then not to have another one until 100 years later: this is a central tendency, not a deterministic period.
 
-This plot uses a log *x* axis. Therefore, every unit distance on the *x* axis indicates a factor of 10 reduction in the probability of a distinct flood.
+This plot uses a log *x* axis. Therefore, every factor-of-ten increase in recurrence interval on the *x* axis indicates a factor-of-ten decrease in the chance that a flood that large or larger happens in a given year.
 
 ## Geomorphic work
 
