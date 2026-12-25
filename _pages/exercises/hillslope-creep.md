@@ -44,7 +44,7 @@ at its base.
 Laboratory hillslopes instrumented down to the grain scale show the same
 exponential shape (Deshpande et al., 2021).
 
-**Every number in these models comes from that figure.** The sliders open at a
+**The creep numbers in these models are set against that figure.** The sliders open at a
 0.10 m e-folding depth and produce 5 mm yr⁻¹ of surface creep, which is where
 Hooke's stations sit.
 
@@ -246,7 +246,7 @@ for a 1 km hillslope whose rivers incise at 0.2 mm yr⁻¹ — values that give 
 50 m hill and relax over a few hundred thousand years, so they look entirely
 reasonable. Use $u_s = \dot\varepsilon\, x' / \Delta z_u$ to work out what
 surface creep velocity those numbers require at the toe, taking Hooke's
-$\Delta z_u = 0.10$ m, and compare it with his measured 1.1–8.4 mm yr⁻¹.
+$\Delta z_u = 0.10$ m, and compare it with his measured range, under 1 to about 8 mm yr⁻¹.
 What does the comparison tell you — about the hillslope, or about the
 parameters? This is what factoring $k_\mathrm{hs}$ buys: a choice that was
 arbitrary becomes checkable.
@@ -334,7 +334,7 @@ are closed and the volume is constant to machine precision.
 | *Hillslope:* steady $u_s$ at the toe | | 5.00 mm yr⁻¹ | **computed**, $\dot\varepsilon L / 2\Delta z_u$ |
 
 At the default incision rate the sliders span surface creep of **2.5 to
-17 mm yr⁻¹**, straddling Hooke's measured 1.1–8.4. That is not a coincidence —
+17 mm yr⁻¹**, overlapping Hooke's measured range, under 1 to about 8. That is not a coincidence —
 it is where the defaults came from.
 
 **No number these models produce is a rate for any particular hillslope or
