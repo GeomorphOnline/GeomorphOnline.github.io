@@ -14,12 +14,12 @@ author_profile: true
 
 ## Learning Goals
 
-* Know that continuity describes equal discharge entering and leaving a reach (or cross section) of a river.
+* Know that continuity, conservation of mass, describes equal discharge entering and leaving a reach (or cross section) of a river when no water is being stored within it.
 * Be able to use the concept of continuity 
 
 ## The concept
 
-Continuity is a state of balance in which everything entering a cross-section must also leave that cross section. Water practically always moves through rivers much more rapidly than flood pulses cause that water to rise or fall. Therefore, we can use this assumption to connect discharge of water (or sediment) from one reach of river to another.
+Continuity is conservation of mass: everything entering a reach of river must either leave it or be stored within it. Water practically always passes through a reach much more quickly than flood pulses cause discharge to rise or fall, so little is stored, and everything entering a cross-section must also leave that cross section. Therefore, we can use this assumption to connect discharge of water (or sediment) from one reach of river to another.
 
 ## Videos
 
