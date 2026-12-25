@@ -55,7 +55,7 @@ This video is also a good source of information and a better source of video con
 2. "Alluvium" applies to all sediment transported by flowing water, and not just to sediment in the river channel.
 
 **River profiles**
-1. Turbulence is a mixing process, and does not slow the water down. (Friction, on the other hand, does.)
+1. Turbulence is a mixing process, and does not slow the water down by itself. (Friction does, and turbulence carries the drag of friction at the bed up through the whole flow.)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ewJimXu3ZLo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
