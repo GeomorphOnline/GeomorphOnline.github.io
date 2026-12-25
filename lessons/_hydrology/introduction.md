@@ -25,7 +25,7 @@ author_profile: true
 
 ### Catchment hydrology
 
-I'm giving you a quick introduction to some core hydrological concepts that will be relevant to thinking of water flowing through watersheds and becoming important for hydrology.
+I'm giving you a quick introduction to some core hydrological concepts that will be relevant to thinking of water flowing through watersheds and becoming important for geomorphology.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FFy-BaTQy6U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
