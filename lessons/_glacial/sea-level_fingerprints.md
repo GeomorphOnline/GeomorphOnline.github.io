@@ -14,7 +14,7 @@ author_profile: true
 
 ## Learning Goals
 
-* Earth's internal tidal effects and rotation help to determine nonuniform sea-level rise
+* Earth's gravity, the deformation of the solid Earth, and Earth's rotation help to determine nonuniform sea-level rise
 * Humor and life lessons from Jerry (my Ph.D. mentor)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yj7JIxU9Af4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
