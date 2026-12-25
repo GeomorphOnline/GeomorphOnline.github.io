@@ -18,6 +18,15 @@ author_profile: true
 * Know about the additional common soil horizons: O, E, and R
 * Understand a bit about the processes that form each of these
 
+## The master horizons, from the top down
+
+* **O**: organic matter (leaves, needles, decomposing plants) accumulated on the surface
+* **A**: mineral soil at the surface, darkened by humified organic matter mixed into it
+* **E**: eluvial horizon, which has lost clay, iron, and aluminum to the horizons below, leaving a pale layer rich in quartz
+* **B**: subsoil, which accumulates the clay, iron and aluminum oxides, or carbonate carried down from above, and develops its own color and structure
+* **C**: little-altered, unconsolidated parent material, including saprolite
+* **R**: hard bedrock
+
 ## Video
 
 I would suggest watching the first of these videos, and then following up with the second if you want an illustrated guide to horizonation and the third if you want to see more about how this is practically approached in the field.
