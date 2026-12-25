@@ -61,11 +61,11 @@ $$\omega = \frac{\tau_b^{3/2}}{\sqrt{\rho C_f}}.$$
 
 ### 4. Relating stream power to erosion rate
 
-If some constant fraction of the stream power is converted to kinetic energy, we can write:
+If some constant fraction of the stream power goes into breaking and removing rock, we can write:
 
 $$\dot{\varepsilon} = k_\epsilon \omega.$$
 
-Here, $$k_\epsilon$$ provides an erosional efficiency. It increases as more energy is consumed in eroding and transporting pieces of bedrock, and therefore becomes higher as the amount of mechanical energy required to fracture and remove rock decreases.
+Here, $$k_\epsilon$$ provides an erosional efficiency. It increases as more energy is consumed in eroding and transporting pieces of bedrock, and therefore becomes higher as the amount of mechanical energy required to fracture and remove rock decreases. Its units, m<sup>3</sup> J<sup>-1</sup>, make this plain: it is the volume of rock removed per joule of stream power.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_ax9Ii_aU7g" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
