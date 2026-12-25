@@ -80,7 +80,7 @@ Glaciers are often comprised of many bodies of ice coming together. These **trib
 
 Similar to hanging valleys, **cirque** are bowl-like, concave valleys formed by glacial erosion. In the image below we see a cirque filled by a glacier. If the ice were to melt, a cirque valley would be left behind.
 
-The image below also shows a **proglacial lake**. These lakes are formed as a glacier advances into a valley and scours out a deep depression and then retreats, leaving behind glacial material that acts as a dam, creating a lake behind it. These lakes are formed at the base of the glacier and continue to the glacially-formed dam.
+The image below also shows a **proglacial lake**: a lake that forms in front of a glacier. This one formed as a glacier advanced into a valley and scoured out a deep depression and then retreated, leaving behind glacial material that acts as a dam, creating a lake behind it. It extends from the front of the glacier to the glacially-formed dam. Other proglacial lakes are dammed by the ice itself, such as Glacial Lake Agassiz, which covered much of northwestern Minnesota.
 
 In this image we can also see a number of icebergs (large chunks of ice that have separated from the main glacier) evidence that this lake is still connected to glaciers. The tour boat shown next to the iceberg in the image is holding approximately 150 people. So, this iceberg is very, very big!
 
