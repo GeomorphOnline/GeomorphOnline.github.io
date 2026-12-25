@@ -61,7 +61,7 @@ Minnesota is a prime example of this, with its own complex glacial history. Most
 
 It is important to note on the image above that there are also many bedrock fractures in the outcrop. These are formed from other geologic processes and not by pebbles sliding across the outcrop. This is a great example of how you can have many geologic processes (faulting, fracturing, rock weathering **and** glacial erosion) overprinting each other in a field setting.
 
-**Glacial chatter marks** are a series of wedge shaped marks form from the sequential chipping of the bedrock surface by rock fragments dragged by glacial ice. As the glacier continues to flow, the fragment will become caught on the bedrock face until it builds up enough pressure to jump to another point of the bedrock, where it gets stuck again, creating a sequence of marks. I like to think of these as "footprints" of a small pebble, long since carried away by glacier ice!
+**Glacial chatter marks** are a series of crescent-shaped marks formed by the sequential chipping of the bedrock surface by rock fragments dragged by glacial ice. As the glacier continues to flow, the fragment will become caught on the bedrock face until it builds up enough pressure to jump to another point of the bedrock, where it gets stuck again, creating a sequence of marks. I like to think of these as "footprints" of a small pebble, long since carried away by glacier ice!
 
 ![Chatter Marks](/assets/images/glacial/StriationsChatterMarks.png)
 >Glacial striations and chatter marks on a bedrock outcrop near Upsala Glacier.
