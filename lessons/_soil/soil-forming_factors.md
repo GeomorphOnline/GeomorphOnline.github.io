@@ -74,7 +74,7 @@ Soils form following the above factors via these processes
 
 ## Video
 
-Jerry Delsol has an excellent introduction to these processes that I've used to help myself learn! It's far better than anything that I could make, so here you are:
+Jerry Delsol has an excellent introduction to these factors that I've used to help myself learn! It's far better than anything that I could make, so here you are:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/US9rSig0LHE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

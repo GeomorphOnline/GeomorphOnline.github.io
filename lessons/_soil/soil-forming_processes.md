@@ -43,7 +43,7 @@ Soils form through the following set of processes:
 
 ## Video
 
-Jerry Delsol again has a great introduction, here to these soil-forming factors:
+Jerry Delsol again has a great introduction, here to these soil-forming processes:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3Dnf2e1i9Ag" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
