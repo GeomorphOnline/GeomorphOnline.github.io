@@ -104,7 +104,7 @@ In order to calculate flow velocity in the channel with the provided information
 
 ### Part A
 
-Using the Law of the Wall and the mean-value theorem (MVT), solve for the mean (i.e., vertically averaged) flow velocity $$\bar{u}$$ [m/s]. *Note that this is the vertically averaged $$\bar{u}$$ that is used, e.g., for Manning's Equation. It is not the time-averaged $$\bar{u}$$ that is used for the Reynolds, i.e., turbulent, decomposition. Your goal is to find the vertically averaged velocity in order to connect flow depth [m] and discharge [m<sup>3</sup>/s].* When applying the MVT, recall that flow velocity is assumed to go to 0 at a small elevation $$z = z_0$$ [m] (due to the fact that we do not take into account the laminar sublayer). Consider a flow of arbitrary depth $$h$$ [m], and express the solution with respect to this depth.
+Using the Law of the Wall and the mean-value theorem (MVT), solve for the mean (i.e., vertically averaged) flow velocity $$\bar{u}$$ [m/s]. *Note that this is the vertically averaged $$\bar{u}$$ that is used, e.g., for Manning's Equation. It is not the time-averaged $$\bar{u}$$ that is used for the Reynolds, i.e., turbulent, decomposition. Your goal is to find the vertically averaged velocity in order to connect flow depth [m] and discharge [m<sup>3</sup>/s].* When applying the MVT, recall that flow velocity is assumed to go to 0 at a small elevation $$z = z_0$$ [m] (because the logarithmic profile does not hold right at the bed, where the flow weaves among the grains). Consider a flow of arbitrary depth $$h$$ [m], and express the solution with respect to this depth.
 
 As a reminder of your calculus days, the MVT provides the average value of a function, $$f(x)$$, over a range of the independent variable ($$x$$) extending from $$x_0$$ to $$x_1$$:
 
@@ -120,7 +120,7 @@ You are quite clever, and after solving for mean velocity, realize that at some 
 
 From this, you know that you can choose to measure flow at only one depth in the channel, but you need to find what this depth is.
 
-Using the Law of the Wall and the Mean Value Theorem, find the depth $$z$$ at which the flow velocity $$u(z)$$ is equal to the mean velocity, $$\bar{u}$$. When applying the Mean value Theorem, recall that flow velocity is assumed to go to 0 at a small elevation $$z = z_0$$ (due to the fact that we do not take into account the laminar sublayer). Consider a flow of arbitrary depth $$h$$, and express the solution as a fraction of this depth.
+Using the Law of the Wall and the Mean Value Theorem, find the depth $$z$$ at which the flow velocity $$u(z)$$ is equal to the mean velocity, $$\bar{u}$$. When applying the Mean value Theorem, recall that flow velocity is assumed to go to 0 at a small elevation $$z = z_0$$ (because the logarithmic profile does not hold right at the bed, where the flow weaves among the grains). Consider a flow of arbitrary depth $$h$$, and express the solution as a fraction of this depth.
 -->
 
 ## 2. Stage--discharge relationship (30 points)
