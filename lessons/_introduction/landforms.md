@@ -58,17 +58,17 @@ Pages for specific landforms from National Geographic, with some short definitio
 * [Plateau](https://www.nationalgeographic.org/encyclopedia/plateau/): a high and relatively low-relief landscape. Examples include the Colorado Plateau in the southwestern USA, The Tibetan Plateau north of the Himalaya, and the Paleozoic Plateau above the incised upper Mississippi valley.
 * [Canyon](https://www.nationalgeographic.org/encyclopedia/canyon/): a deeply entrenched river valley with steep bedrock walls. The word **gorge** is often used for an especially steep and narrow canyon.
 * [Mesa](https://www.nationalgeographic.org/encyclopedia/mesa/): a flat-topped isolated hill
-* [Butte](https://www.nationalgeographic.org/encyclopedia/butte/): an isolated hill with high, steep sides
+* [Butte](https://www.nationalgeographic.org/encyclopedia/butte/): an isolated, flat-topped hill with high, steep sides that is taller than it is wide (a mesa is wider than it is tall)
 * [Bluff](https://www.nationalgeographic.org/encyclopedia/bluff/): rocky cliffs and hills around a body of water, such as a lake or river.
 * [River](https://www.nationalgeographic.org/article/understanding-rivers/): naturally-flowing streams of water. These play a role in carving their own channels and valleys.
 * [Alluvial fan](https://www.nationalgeographic.org/encyclopedia/alluvial-fan/): a landform that is built where sediment from the mountains deposits as it meets a lowland basin.
 * [River delta](https://www.nationalgeographic.org/encyclopedia/delta/): the low-relief area where a river meets a body of slow-moving water and deposits its sediment.
-* [Beach](https://www.nationalgeographic.org/encyclopedia/beach/): strip of gently sloping vegetation-free land along a shore.
+* [Beach](https://www.nationalgeographic.org/encyclopedia/beach/): strip of loose sediment (sand, gravel, or cobbles) along a shore, shaped by waves.
 * [Coastal plain](https://www.nationalgeographic.org/encyclopedia/coastal-plain/): flat-lying land next to an ocean.
 * [Isthmus](https://www.nationalgeographic.org/encyclopedia/isthmus/): a narrow strip of land that connects two landmasses.
 * (Aeolian) [Dune](https://www.nationalgeographic.org/encyclopedia/dune/): An organized mound whose shape relates to the flow that forms it. Note that the NatGeo page here refers only to those formed by wind, but that dunes are common on sand-bed rivers as well.
-* [Rift valley](https://www.nationalgeographic.org/encyclopedia/rift-valley/): a valley that forms due to spreading between Earth's tectonic plates; examples include Iceland's Þingvellir; East Africa's rift through Ethiopia, Kenya, and Tanzania (and extends into the Red Sea); and the Lake Superior basin and surrounding tectonically inactive Midcontinent Rift.
-* [Volcano](https://www.nationalgeographic.org/article/types-volcanic-cones/): a landform created through eruption of lava onto Earth's surface.
+* [Rift valley](https://www.nationalgeographic.org/encyclopedia/rift-valley/): a valley that forms where Earth's lithosphere is stretched and pulled apart, which can eventually split a plate in two; examples include Iceland's Þingvellir; East Africa's rift through Ethiopia, Kenya, and Tanzania (and extends into the Red Sea); and the Lake Superior basin and surrounding tectonically inactive Midcontinent Rift.
+* [Volcano](https://www.nationalgeographic.org/article/types-volcanic-cones/): a landform built where molten rock and its fragments (lava, ash, and other volcanic debris) erupt onto Earth's surface.
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
