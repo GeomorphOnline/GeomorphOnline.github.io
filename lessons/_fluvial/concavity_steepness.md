@@ -68,7 +68,7 @@ Here, $$S$$ is channel slope, $$k_s$$ is a steepness index, and $$\theta$$ is th
 
 *Modified from Boulton et al. (2013)*
 
-* The slopes of hillsides and debris-flow channels are unchanging with respect to drainage area. Panels A and B indicate this.
+* The slopes of hillsides and debris-flow channels change only slowly with drainage area, and do not follow the power law of the river channels. Panels A and B indicate this.
 * A knickpoint -- a sudden break (increase) in slope in the river long profile, is represented by an increase in the steepness index. Such a knickpoint may represent a different lithology or climate or the response of a river to some tectonic uplift event.
 
 
