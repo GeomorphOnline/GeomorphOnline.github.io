@@ -44,7 +44,7 @@ Page through these to give yourself an idea of what Manning's $$n$$ means and wh
 
 [Yochum et al. (2014), Photographic Guidance for Selecting Flow Resistance Coefficients in High-Gradient Channels, General Technical Report RMRS-GTR-323, US Forest Service Rocky Mountain Research Station.](https://www.fs.fed.us/rm/pubs/rmrs_gtr323.pdf)
 
-[USGS Water Resources Division (1984), Guide for Selecting Manning's Roughness Coefficients for Natural Channels and Flood Plains, FHWA-TS-84-204, US DOT Federal Highway Administration.](https://www.fhwa.dot.gov/bridge/wsp2339.pdf)
+[Arcement, G. J., Jr., and Schneider, V. R. (1989), Guide for Selecting Manning's Roughness Coefficients for Natural Channels and Flood Plains, USGS Water-Supply Paper 2339 (first issued in 1984 as FHWA-TS-84-204, US DOT Federal Highway Administration).](https://www.fhwa.dot.gov/bridge/wsp2339.pdf)
 
 ### Tables
 
