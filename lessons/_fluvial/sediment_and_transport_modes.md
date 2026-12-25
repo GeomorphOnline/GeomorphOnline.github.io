@@ -74,7 +74,7 @@ As always, when watching these UK-style physical geography videos, replace "ener
 * Sediment falls back to the bed at a settling velocity, $$w_s$$. This is a terminal velocity -- that is, the velocity at which the forces pulling the particle downward are balanced by upwards drag, such that the particle stops accelerating.
 * Sediment is concentrated near the bed, and this is mixed upwards into the flow at a rate given by turbulent mixing -- $$\kappa u_\tau$$. Recall from earlier that $$u_\tau$$ is the shear velocity and $$\kappa$$ is von Kármán's constant.
 
-Combining these provides the Rouse Number, $$P$$, a dimensionless number providing the
+Combining these provides the Rouse Number, $$P$$, a dimensionless number providing the ratio of the rate at which particles settle to the rate at which turbulence mixes them upwards:
 
 $$P = \frac{w_s}{\kappa u_\tau}$$
 
