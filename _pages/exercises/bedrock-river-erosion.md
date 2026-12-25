@@ -40,8 +40,8 @@ any difference between what arrives and what leaves.
 Compare that with [the gravel river](/exercises/gravel-river-long-profile/),
 where the bed goes up or down according to whether sediment is arriving faster
 than it departs. A gravel river answers a disturbance by spreading it out. A
-bedrock river answers by sending it upstream as a step, which keeps its edge as
-it travels. Drop base level in both and watch the difference.
+bedrock river answers by sending it upstream as a step, which (for $n = 1$)
+keeps its shape as it travels. Drop base level in both and watch the difference.
 
 <!--
   The stylesheet is not optional and must come first. The script cannot size a
