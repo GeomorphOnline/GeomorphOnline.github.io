@@ -158,7 +158,7 @@ Now that you have had a chance to explore some different ways of using QGIS to v
 
 ### 12. Soils
 
-A key component of soils and geomorphology is the relationship between erosion (or deposition) and soil production. Pick three points in the subset of the map where you analyzed process domains, and describe whether you think the soils will be thick or thin, and how that relates to the processes occurring (and their rates). As this is an exploratory assignment, your answers need not be right to be graded highly, but if they are wrong without an explanation, your grade will be poor! Make sure to provide reasoning behind all of your point placements.
+A key component of soils and geomorphology is the relationship between erosion (or deposition) and soil production. Pick points in the subset of the map where you analyzed process domains where you expect the shallowest, deepest, youngest, and oldest soils, and describe why you think the soils will be thick or thin, young or old, and how that relates to the processes occurring (and their rates). As this is an exploratory assignment, your answers need not be right to be graded highly, but if they are wrong without an explanation, your grade will be poor! Make sure to provide reasoning behind all of your point placements.
 
 Be sure to submit a copy of your map with labeled points in your write-up. You learned how to create GeoPackages above, and this could be a great way to work with this as well. In **Layer Properties**, QGIS allows you to set labels on your points, which could also be helpful.
 
