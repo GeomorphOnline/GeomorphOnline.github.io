@@ -27,7 +27,7 @@ Here's the essential classification of river deltas, as influenced by waves, tid
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/A47ythEcz74" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Jaia Syvitski: Deltas and global change
+## Jai Syvitski: Deltas and global change
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jnUsLscfvRk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
