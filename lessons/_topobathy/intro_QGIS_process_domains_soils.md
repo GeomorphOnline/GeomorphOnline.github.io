@@ -24,12 +24,12 @@ author_profile: true
 
 ## Deliverables: 60 points total
 
-* (10 points) An exported map showing a DEM imported into QGIS, set up with a semi-transparent elevation color ramp over a shaded-relief map. Include a scale. Use the Print Layout tool to produce this. (See Step 7.)
+* (10 points) An exported map showing a DEM imported into QGIS, set up with a semi-transparent elevation color ramp over a shaded-relief map. Include a scale. Use the Print Layout tool to produce this. (See Steps 7 and 9.)
 * (10 points) This same map, but with overhead imagery (using HCMGIS) replacing the colored elevation data set.
 * (25 points) This same map once more, but this time with the semi-transparent colored DEM replaced by semi-transparent GIS vector layers delineating hillslope vs. channel process domains in a subset of this landscape. Additionally, include an explanation of how you chose different process domains, as described in Step 11, below.
 * (15 points) Identify graphically and in words the locations on the landscape in which you expect to find the shallowest and deepest soils, as well as the youngest and oldest soils. Here, it is your reasoning that counts! Think back to soil-production functions and think about what factors may cause hillslope material to erode quickly or to stay in place for a long time. See Step 12 for more information on this.
 
-You are expected to hand in a **single PDF document** that is responsive to the above three bullet points, including both the maps and the text. There are many tools that you may use to stitch PDFs together (web searches are your friend).
+You are expected to hand in a **single PDF document** that is responsive to the above four bullet points, including both the maps and the text. There are many tools that you may use to stitch PDFs together (web searches are your friend).
 
 ## Steps
 
