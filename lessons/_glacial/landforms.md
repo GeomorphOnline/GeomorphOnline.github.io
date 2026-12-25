@@ -118,7 +118,7 @@ Below are a number of "future" glacial erratics. These rocks are currently being
 
 
 ![Small Erratic](/assets/images/glacial/SmallErratic.png)
->This piece of rock is considerably smaller but, once deposited, will still become a glacial erratic. Note how the edges of this rock have been rounded by glacial motion. The ice around this rock is also covered in dirt and debris. This, too, will ultimately be deposited by the glacier.
+>This piece of rock is considerably smaller but, once deposited, will still become a glacial erratic. Note how angular this rock still is: rocks carried on top of the ice mostly fell onto it from the valley walls and ride along passively, so they keep their sharp edges. Rocks dragged along the glacier's bed are the ones that become rounded and striated. The ice around this rock is also covered in dirt and debris. This, too, will ultimately be deposited by the glacier.
 
 ![Fossil Erratic](/assets/images/glacial/ErraticFossil.png)
 >Glaciers transport all types of rock. This piece of rock on the glacier contains several pieces of ammonite (an extinct, marine mollusc) fossils. It's amazing to think about this small organism passing its life in the ocean, then having its shell become part of a fossilized rock unit, only to be picked up by a glacier and transported many miles. All part of the geologic process and very cool to think about!
