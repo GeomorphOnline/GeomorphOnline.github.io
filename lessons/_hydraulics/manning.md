@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*Flow resistance is proportional to flow depth, which modulates the influence of bed roughness. Deeper flows feel the bed less.*
+*Flow resistance depends on flow depth, which modulates the influence of bed roughness. Deeper flows feel the bed less.*
 
 ## Learning Goals
 
