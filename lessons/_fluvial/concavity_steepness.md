@@ -55,7 +55,7 @@ Here, $$S$$ is channel slope, $$k_s$$ is a steepness index, and $$\theta$$ is th
 
 **Steepness index** indicates whether a channel is unexpectedly steep or gentle in slope when compared to its drainage area. We expect channel slopes to decrease with drainage-basin area.
 
-**Concavity** is positive for a concave-up channel, negative for a convex-up channel, and 0 for a channel with a constant slope. (I can write this because of the Hack's Law relationship between channel distance downstream and channel concavity.)
+**Concavity** is positive for a concave-up channel, negative for a convex-up channel, and 0 for a channel with a constant slope. (I can write this because Hack's Law tells us that drainage area increases with distance downstream, so a slope that decreases with area also decreases downstream.)
 
 ![Anderson & Anderson](/assets/images/fluvial/13_GR01_slope_area_concavity.jpg)
 
