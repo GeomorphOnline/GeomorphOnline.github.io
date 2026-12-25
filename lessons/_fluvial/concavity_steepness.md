@@ -34,7 +34,7 @@ The exponent, $$h$$, is obtained by a curve fit with data from natural landscape
 
 *Hack's Law describes the relationship between the length of the longest river in a catchment and the drainage-basin area. This data set from [Sassolas-Serrayet et al. (2018)](https://www.nature.com/articles/s41467-018-06210-4) shows how it holds true across the Bhutanese Himalaya.*
 
-Rivers in more humid climates tend to be fed by more groundwater, leading to wider angles between tributaries. This leads to broad, branching drainage networks and a greater increase in drainage-basin area than in arid systems, which are fed by overland flow that produces river systems that flow more parallel to one another.
+Rivers in more humid climates tend to be fed by more groundwater, leading to wider angles between tributaries. This leads to broad, branching drainage networks, unlike arid systems, which are fed by overland flow that produces river systems that flow more parallel to one another. Yi et al. (2018) found that arid basins keep their proportions as they grow, whereas humid basins become relatively narrower as they grow.
 
 ![USA Hack's Law as a function of climate](https://royalsocietypublishing.org/cms/asset/2b87c479-f23a-4b1e-b941-a2c8bb019b4c/rspa20180081f01.jpg)
 
