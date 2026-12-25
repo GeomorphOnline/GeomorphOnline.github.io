@@ -78,7 +78,7 @@ As an aside, the three types of deltas noted are built by different dominant pro
 ![The fluvial system](https://www.nps.gov/subjects/geology/images/3Zones_Fluvial_1204-2018_tte-01.jpg?maxwidth=1200&autorotate=false)
 *The fluvial system, by Trista L. Thornberry-Ehrlich of Colorado State University*
 
-This diagram is from the USGS page on [River Systems and Fluvial Landforms](https://www.nps.gov/subjects/geology/fluvial-landforms.htm). This page provides additional entry-level information on fluvial geomorphology.
+This diagram is from the National Park Service page on [River Systems and Fluvial Landforms](https://www.nps.gov/subjects/geology/fluvial-landforms.htm). This page provides additional entry-level information on fluvial geomorphology.
 
 <br/>
 <br/>
