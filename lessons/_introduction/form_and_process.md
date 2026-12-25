@@ -43,7 +43,7 @@ This short introductory video by [Peter Knight](https://www.keele.ac.uk/gge/ourp
 
 * Tectonic forces uplift mountain belts
 * These steep lands begin to erode via hillslope and fluvial processes
-* Eventually, the mountains become high enough that passing clouds rise, condensing their water and dropping vast amounts of rain on the windward side
+* As the mountains grow, moist air blowing toward them is forced upward, cools, and condenses its water vapor into clouds and rain, dropping vast amounts of rain on the windward side
 * This rain makes erosion more efficient, potentially altering the shape of the mountain range and causing its drainage divide to migrate towards the more slowly eroding drier side.
 
 ![Orographic precipitation across the Sierra Nevada](/assets/images/introduction/OrographicPrecipSierraNevada.png)
