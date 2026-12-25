@@ -25,7 +25,9 @@ Some of this material is from and/or inspired by [Prof. Phil Larson's](https://s
 
 [Five Factors of Soil Formation](https://extension.umn.edu/soil-management-and-health/five-factors-soil-formation) (From *University of Minnesota Extension*)
 
-## Five Factors: Hans Jenny (1941)
+## Five Factors: Dokuchaev (1883) and Jenny (1941)
+
+Dokuchaev identified these factors; Jenny wrote them as an equation, $$S = f(cl, o, r, p, t)$$.
 
 [Adapted from P.H. Larson]
 
