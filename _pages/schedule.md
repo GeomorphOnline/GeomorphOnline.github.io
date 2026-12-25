@@ -23,7 +23,7 @@ permalink: /schedule/
 
 ## Week 2: Introduction: transport laws, form and process; Mapping and topography
 
-[**Land surveying course notes PDF**](01_Surveying.pdf) (not used extensively in the online version of the course, but provided for your knowledge and potential later use)
+[**Land surveying course notes PDF**](/assets/notes/01_Surveying.pdf) (not used extensively in the online version of the course, but provided for your knowledge and potential later use)
 
 ***Sept. 14th***
 
