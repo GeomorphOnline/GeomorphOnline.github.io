@@ -168,8 +168,8 @@ That lower panel has to have its own axis. At the default settings the hill
 stands 6.25 m above the rivers while the creep dies away over 0.10 m — a ratio
 of over 60 to 1. Drawn to the same vertical scale as the topography, all of the
 motion would be a smear well under one pixel tall. The depth axis reaches
-0.20 m, which is the deepest e-folding any of Hooke's stations shows — the
-slider does not offer a creeping layer deeper than anyone measured.
+0.20 m, twice the e-folding depth of the fast-moving upper part of Hooke's
+profiles.
 
 Three sliders: $k_u$ and $\Delta z_u$ as before, plus $\dot\varepsilon$, the
 rate at which the rivers cut down. Set it **negative** and they aggrade
