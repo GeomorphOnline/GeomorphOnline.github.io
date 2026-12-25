@@ -34,7 +34,7 @@ These videos by Darron Gedge, secondary school geography teacher in New Zealand.
 
 ### Erosion and sedimentation: How rivers shape the landscape
 
-This first video provides a good description of fluvial processes from the sources of the rivers to the sea, with one exception. The author states that flow slows down as a river moves downstream. In fact, river velocities remain remarkably constant through their whole course: even though they are steeper at the headwaters, they are deeper farther downstream. Recall Manning's Equation or the Law of the Wall to see why this is. The real reason for the lower erosion farther downstream is because the river becomes transport-limited with high sediment inputs, and therefore cannot access the bedrock at the bottom of the channel.
+This first video provides a good description of fluvial processes from the sources of the rivers to the sea, with one exception. The author states that flow slows down as a river moves downstream. In fact, river velocities remain remarkably constant through their whole course, and often increase slightly downstream: even though they are steeper at the headwaters, they are deeper farther downstream. Recall Manning's Equation or the Law of the Wall to see why this is. One major reason for the lower erosion farther downstream is that the river becomes transport-limited with high sediment inputs, and therefore cannot access the bedrock at the bottom of the channel.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EMwGPPJ1Umk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
