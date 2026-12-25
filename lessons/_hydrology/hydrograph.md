@@ -20,7 +20,7 @@ author_profile: true
 
 ## River discharge
 
-River discharge is the sum of all water inputs (precipitation, groundwater exfiltration, snowmelt) and outputs (evapotranspiration, groundwater infiltration, snow/ice storage) that have occurred in the catchment feeding a particular point along a river. Such a point, for example, could occur somewhere in the basin below. If this point is at the outlet of the basin, it is equal to the $$Q$$ shown at the right:
+River discharge is the sum of all water inputs (precipitation) and outputs (evapotranspiration), together with the release of water from storage (groundwater exfiltration, snowmelt) and its uptake into storage (groundwater infiltration, snow and ice accumulation), that have occurred in the catchment feeding a particular point along a river. Such a point, for example, could occur somewhere in the basin below. If this point is at the outlet of the basin, it is equal to the $$Q$$ shown at the right:
 
 ![Catchment and river discharge](/assets/images/hydrology/watershed_inputs_outputs.png)
 
