@@ -189,13 +189,13 @@ Next, on another set of axes, plot the relative proportion of time that the rive
 
 ### Part C
 
-Now, multiply these together (i.e., $$Q_s/P_R$$) to obtain the amount of net sediment transport performed by events of different recurrence intervals. This will show you the relative geomorphic effectiveness of each flood: you should see that larger ones have a higher sediment-transport capacity but occur much more rarely. Plot this (sediment discharge times ) on the *y* axis and water discharge on the *x* axis.
+Now, multiply these together (i.e., $$Q_s/P_R$$) to obtain the amount of net sediment transport performed by events of different recurrence intervals. This will show you the relative geomorphic effectiveness of each flood: you should see that larger ones have a higher sediment-transport capacity but occur much more rarely. Plot this (sediment discharge times $$1/P_R$$) on the *y* axis and water discharge on the *x* axis.
 
 ### Part D
 
 Using this last plot, pick the most geomorphically effective discharge; it should appear as a peak in the plot of $$Q_s/P_R$$ vs. $$Q$$. How does this compare to the bankfull discharge?
 
-*Hint: this number may not, as expected, correspond to bankfull discharge. Indeed, you may need to extend the range of floods that you are considering to find where this optimum lies. You can think about how this could relate to human modifications to the river channel. Also think about how close a bankfull discharge may be to that given here: is it in the ballpark or not?*
+*Hint: this number may not correspond to bankfull discharge, as you might expect it to. Indeed, you may need to extend the range of floods that you are considering to find where this optimum lies. You can think about how this could relate to human modifications to the river channel. Also think about how close a bankfull discharge may be to that given here: is it in the ballpark or not?*
 
 <!-- Then, on another set of axes, plot the frequency of each flood (*y* axis), which is the reciprocal of its return period, against water discharge (*x* axis).
 
@@ -212,7 +212,7 @@ Note 1: Engineers would design with a bit of a factor of safety atop this; here 
 
 Note 2: Once the levees are installed, the channel will no longer be able to spill out onto its floodplain. Therefore, you will have to recalculate your stage--discharge relationship to consider the flows through the channel alone. You needn't worry about those that are greater than 2 meters spilling out onto the floodplain; this is why you are building levees!
 
-Show the new stage--discharge relationship and describe provide the minimum levee height to contain the 200-year flood. Again, a spreadsheet may help here.
+Show the new stage--discharge relationship and provide the minimum levee height to contain the 200-year flood. Again, a spreadsheet may help here.
 
 ### Part B
 
@@ -253,7 +253,7 @@ where $$h$$ and $$S$$ are the channel depth and slope, respectively. In the case
 
 $$l_{bw} = \frac{\Delta h}{S},$$
 
-where $$\Delta h$$ is the difference in stage between the pre- and post-flood levees.
+where $$\Delta h$$ is the difference in stage, for the same discharge, before and after the levees are built.
 
 ***Old text: this is more work. You can do this, but need not:***
 *Using the two rating curves that you plotted together in Part B, calculate and plot the distance upstream over which you expect water levels to increase as a result of the levees (i.e, the backwater length) on the $$y$$ axis, and the river discharge on the $$x$$ axis. Comment on this plot and its implications for river management; you may use the ProPublica material as a guide.*
