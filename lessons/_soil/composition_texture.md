@@ -47,7 +47,7 @@ From USGS Open-File Report 2006-1195: Typos for sizes: 33.1 mm --> 38.1 mm; 0.54
 
 Soil scientists draw two of these lines differently. The USDA texture triangle above defines clay as smaller than 2 μm, silt as 2–50 μm, and sand as 50 μm to 2 mm.
 
-Beyond sand is gravel, which comprises pebbles, cobbles, and boulders. These are not part of the soil classification, but are important to geomorphology.
+Beyond sand is gravel, which comprises granules, pebbles, cobbles, and boulders. Soil texture classes are defined on the fraction finer than 2 mm; coarser rock fragments are described with modifiers such as "gravelly" or "cobbly". These coarse fragments are important to geomorphology.
 
 ## Video: Field Soil Classification
 
