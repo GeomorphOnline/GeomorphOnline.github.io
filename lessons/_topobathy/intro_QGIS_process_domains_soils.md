@@ -41,7 +41,7 @@ https://qgis.org/en/site/forusers/download.html
 
 Ubuntu Linux:
 ```
-sudo apt install qgis qgis-dev
+sudo apt install qgis qgis-plugin-grass
 ```
 
 ### 2. Download and unzip the DEM
