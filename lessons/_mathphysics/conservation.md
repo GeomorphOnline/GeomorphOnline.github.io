@@ -34,5 +34,7 @@ author_profile: true
 
 [PDF created during the video lecture](/assets/images/mathphysics/Conservation.pdf)
 
+In these notes, IN and OUT are the rates at which rock is added and removed per unit width into the page (for example, m<sup>2</sup>/s), so that dividing their difference by the breadth of the pile, $$b$$, gives its rate of change in height.
+
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
