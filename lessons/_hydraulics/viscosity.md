@@ -67,9 +67,9 @@ The above example is of a linear elastic material because there is a direct prop
 
 Similarly, a linear viscous fluid (or simply, a "viscous fluid") has a linear relationship between *stress*, $$\sigma$$, and ***strain rate***, $$\dot{\varepsilon} = \mathrm{d}\varepsilon / \mathrm{d}t$$. This is the defining difference between an elastic and a viscous material: an elastic material deforms to an extent that is determined by the stress, and will return to its original shape when the stress is removed. A viscous fluid, on the other hand, deforms at a **rate** given by the applied stress. And when this stress is removed, the fluid stops deforming, but doe snot return to its original shape.
 
-In equation form:
+In equation form, for a fluid sheared between two parallel plates, the stress is a shear stress, $$\tau$$, and the strain rate is the velocity gradient across the fluid, $$\mathrm{d}u/\mathrm{d}z$$:
 
-$$\sigma = \mu \frac{\mathrm{d}\varepsilon}{\mathrm{d}t} = \mu \dot{\varepsilon}$$,
+$$\tau = \mu \frac{\mathrm{d}u}{\mathrm{d}z}$$,
 
 where $$\mu$$ is the viscosity, which we also call the *dynamic viscosity*. *(Note/aside: those of you in geophysics courses may see $$\eta$$ as viscosity and $\mu$ as one of the elastic Lamé parameters. Tough noogies. Conflicting conventions were established long ago, and wish as we might, we can't do much to change that until someone improbably creates a scientific board to create a set of standards and -- perhaps more improbably -- the scientists actually listen to them.)*
 
