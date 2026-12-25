@@ -49,7 +49,7 @@ This MinuteEarth piece is a good follow-on from Dave Montgomery's Nobel Conferen
 
 **Parent Material** is the original material from which the regolith is formed. It can be bedrock, wind-blown sediment, glacial till, etc.
 
-**Mobile Regolith** is exactly what it sounds like: regolith that can move! In geomorphology, sometimes we are concerned with soil formation, and sometimes we just want to know what is physically attached to the hillside vs. what can be easily mobilized and transported.
+**Mobile Regolith** is exactly what it sounds like: regolith that can move! In geomorphology, sometimes we are concerned with soil formation, and sometimes we just want to know what is physically attached to the hillside vs. what can be easily mobilized and transported. In hillslope geomorphology, "soil" usually means this mobile layer, and "soil production" means the conversion of immobile rock or saprolite into mobile regolith. This is the meaning in the soil-production-function and hillslope lessons.
 
 ### Soils Geomorphology
 
