@@ -106,8 +106,8 @@ goes up at $U$ together, and no *relative* base-level change is left. The river
 keeps eroding and loses its steady state: relief closes toward zero while every
 elevation climbs, and the base-level slider creeps up on its own to show where
 base level has got to. A landscape can be uplifting everywhere and still give its
-rivers nothing to cut into. With no uplift, base level cannot come up at all,
-which is the physics rather than a limit of the controls.
+rivers nothing to cut into. With no uplift and base level locked to it, the
+outlet stays where it is.
 
 **There is only one channel.** No tributaries, no confluences, and no
 accumulation of discharge from a branching network: just a single long profile
