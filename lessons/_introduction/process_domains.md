@@ -35,6 +35,8 @@ This first video is a basic introduction to process domains as well as conceptua
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/cg1UEKnZYBA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Note: around 6:47, the slide's caption labels the critical shear stress $$\tau_b$$; it is $$\tau_c$$. The equation on that slide is also in dimensionless form: the stresses are Shields stresses, $$\tau^* = \tau / [(\rho_s - \rho) g D]$$, and $$q_s$$ is a dimensionless sediment-transport rate.
+
 Between this first and second video, reflect for a little bit and think of and/or write down what you think a few geomorphic process domains might be. Try to justify your decisions based on how you might be able to best isolate one important set of processes acting on the landscape from another.
 
 ### Major process domains and their links
