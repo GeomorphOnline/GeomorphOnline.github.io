@@ -63,11 +63,11 @@ Soils form following the above factors via these processes
     * Sediment deposition
 * **Loss**
   * Erosion -- stripping of organic and mineral content from the surface (e.g., by wind, water, ice)
-  * Dissolution -- removal of minerals within the soil in solution
+  * Dissolution -- removal of minerals within the soil in solution, and leaching of this dissolved matter out of the soil completely
 * **Transformation**
   * Decomposition of primary minerals into secondary minerals
-  * Translocation (movement of material within soils)
-* **Leaching** = movement of dissolved matter via groundwater in a soil.  May move it within the soil or carry dissolved matter out of the soil completely.
+* **Translocation** = movement of material within the soil
+  * Leaching = movement of dissolved matter via groundwater in a soil
   * Leaching from upper soil units into deeper soil units (can carry materials down via water that changes pH, gas content, and redox as the water evaporates).
   * Leaching from parent material or organic matter.
 

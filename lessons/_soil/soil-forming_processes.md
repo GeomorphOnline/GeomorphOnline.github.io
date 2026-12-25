@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*Soils form via four major processes: addition, loss, transformation, and leaching.*
+*Soils form via four major processes: addition, loss, transformation, and translocation.*
 
 ## Learning Goals
 
@@ -18,7 +18,7 @@ author_profile: true
 
 ## Acknowledgment
 
-The list of soil-forming processes is lifted near-verbatim from [Prof. Phil Larson's](https://sbs.mnsu.edu/academics/geography/faculty-and-staff/phillip-larson/) Physical Geography course.
+The list of soil-forming processes is lifted near-verbatim from [Prof. Phil Larson's](https://sbs.mnsu.edu/academics/geography/faculty-and-staff/phillip-larson/) Physical Geography course, arranged here into the four processes of Simonson (1959): additions, losses, transformations, and translocations.
 
 ## Soil-forming processes
 
@@ -32,11 +32,11 @@ Soils form through the following set of processes:
     * Sediment deposition
 * **Loss**
   * Erosion -- stripping of organic and mineral content from the surface (e.g., by wind, water, ice)
-  * Dissolution -- removal of minerals within the soil in solution
+  * Dissolution -- removal of minerals within the soil in solution, and leaching of this dissolved matter out of the soil completely
 * **Transformation**
   * Decomposition of primary minerals into secondary minerals
-  * Translocation (movement of material within soils)
-* **Leaching** = movement of dissolved matter via groundwater in a soil.  May move it within the soil or carry dissolved matter out of the soil completely.
+* **Translocation** = movement of material within the soil
+  * Leaching = movement of dissolved matter via groundwater in a soil
   * Leaching from upper soil units into deeper soil units (can carry materials down via water that changes pH, gas content, and redox as the water evaporates).
   * Leaching from parent material or organic matter.
 
