@@ -47,6 +47,8 @@ This normalization over width then provides a form that can be combined directly
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/kqUNVgn3tZE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Note: from about 14:30, I use $$\Delta z$$ for two different things: the height (flow depth) of the control volume, and the drop in the water surface over the time $$\Delta t$$. Keep them apart as you follow along: the first becomes the flow depth, $$h$$, and the second becomes $$\bar{u} S \Delta t$$.
+
 ### 3. Relationship to shear stress
 
 Prior to these videos, I often spoke of shear stress as what causes erosion and sediment transport. Here I show the tight relationship between shear stress and stream power. In particular:
@@ -78,6 +80,8 @@ $$\dot{\varepsilon} = K A^m S^n.$$
 For unit stream power, $$n = 1$$ and $$m \approx 0.5$$. $$K$$ then has units of m<sup>1-2m</sup> per unit time, which is why its units change with $$m$$.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/erlhgz3kc80" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+Note: around 11:00, I credit the relationship $$b \propto Q^{1/2}$$ to Wolman and Miller. It comes from the hydraulic-geometry work of Leopold and Maddock (1953), who found an average downstream exponent of 0.5 for width.
 
 <br/>
 <br/>
