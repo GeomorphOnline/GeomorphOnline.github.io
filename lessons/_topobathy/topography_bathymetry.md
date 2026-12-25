@@ -30,7 +30,7 @@ author_profile: true
 ## Images
 
 ![ETOPO1 topography + bathymetry](https://www.ngdc.noaa.gov/mgg/image/color_etopo1_ice_low.jpg)
-*ETOPO1 topography + bathymetry (NASA)*
+*ETOPO1 topography + bathymetry (NOAA)*
 
 ![Earth's hypsometry](https://upload.wikimedia.org/wikipedia/commons/9/95/EarthHypso.png)
 *[From Robert Stern, UT Dallas](https://en.wikipedia.org/wiki/Hypsometry#/media/File:EarthHypso.png).* Earth's hypsometry is bimodal, split between the deep ocean basins and the high continents. Think about how plate tectonics produces this, and how this may make us unique when compared to other planetary bodies.
