@@ -30,7 +30,7 @@ The fluvial system begins when surface water converges on hillslopes, forming sm
 
 ## Videos
 
-These videos by Darron Gedge, secondary school geography teacher in New Zealand. They have excellent visuals and only require a few small caveats (possibly simplifications that he made to explain the processes to school students) in order to explain them.
+These videos are by Darron Gedge, a secondary-school geography teacher in New Zealand. They have excellent visuals and only require a few small caveats (possibly simplifications that he made to explain the processes to school students).
 
 ### Erosion and sedimentation: How rivers shape the landscape
 
