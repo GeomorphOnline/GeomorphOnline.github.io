@@ -117,7 +117,7 @@ In a classic study by Wolman and Miller (1960), *Magnitude and frequency of forc
 
 * The *x* axis is the applied stress. For steady, uniform flow -- a good assumption here -- this can be considered to be $$\tau_b = \rho g h S$$.
 * Line **a** is the rate of sediment transport. Note that this is nonlinearly proportional to applied stress -- that is, when $$\tau_b$$ (*x* axis) doubles, **a** more than doubles. This nonlinearity means that ***large floods are extra effective at moving sediment***.
-* Line **b** is the frequency that some stress will occur. This requires taking a couple of pieces of information into account:
+* Line **b** is the frequency that some stress will occur. It is peaked: very low flows and very large floods are both rare, and some modest flow is the most common. Its falling limb requires taking a couple of pieces of information into account:
   * Small floods are more frequent than large floods (see above).
   * Shear stress is proportional to flow depth, and flow depth does not increase linearly with river discharge (see above), especially when the channel is inset within a floodplain.
 * Line **c** combines lines **a** and **b** to demonstrate that an ***intermediate flood*** -- one that is greater than an everyday flow but still occurs with some frequency -- produces the most time-integrated geomorphic work.
