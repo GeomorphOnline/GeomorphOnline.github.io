@@ -86,7 +86,7 @@ Ice motion performs erosional work on the glacial bed and, as a result, generate
 
 **Glacial abrasion**, or when small rock fragments are dragged along a glacier bed by sliding ice, *generally makes the bed smoother*. Think of this process as similar to sandpaper moving across a continuous wood surface. Over time, (with continuous abrasion) the "wood" is smoothed out and polished.
 
-**Glacial quarrying**, in comparison, is when rock chunks (greater than 1 cm) are picked up from the bed as the glacier flows, leaving behind small indents from where the fragments were taken. As a result, glacial quarrying *generally makes the bed rougher* and is a key generator of bed roughness. This is similar to sandpaper moving across wood surface with many knots and chunks that can get picked up.
+**Glacial quarrying**, in comparison, is when the glacier pries loose whole blocks of bedrock from its bed as it flows: the rock first cracks where the ice presses hard against bumps in the bed and where water-filled cavities open on their down-ice sides, and the ice then carries away the loosened blocks, leaving behind small indents from where the fragments were taken. As a result, glacial quarrying *generally makes the bed rougher* and is a key generator of bed roughness. This is similar to sandpaper moving across wood surface with many knots and chunks that can get picked up.
 
 
 ![Wood Knot](/assets/images/glacial/Wood_Knot.jpeg)
