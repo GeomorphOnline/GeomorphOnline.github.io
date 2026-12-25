@@ -13,7 +13,7 @@ author_profile: true
 *We can describe river and drainage basin geometry in a way that links to the stream-power law for bedrock incision.*
 
 ## Learning Goals
-* Learn how drainage-basin area and river discharge relate via Hack's Law.
+* Learn how drainage-basin area and mainstem channel length relate via Hack's Law.
 * Know the definitions of steepness and concavity index for river systems.
 
 ## Hack's Law
