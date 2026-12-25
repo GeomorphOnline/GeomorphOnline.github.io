@@ -29,6 +29,8 @@ author_profile: true
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FQpEeyWsVNo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Note: the derivation in this video carries two sign slips that cancel each other. Around 4:13, the diffusion equation should read $$\partial z/\partial t = +k_m\, \partial^2 z/\partial x^2$$ (with a minus sign, it would sharpen hilltops instead of rounding them), and an eroding surface lowers, so $$\partial z/\partial t = -\dot{\varepsilon}$$. Together, these give the same result as in the video: $$\dot{\varepsilon} = -k_m\, \mathrm{d}^2 z/\mathrm{d}x^2$$ and $$z = z_0 - (\dot{\varepsilon}/2k_m)\, x^2$$. Around 21:32, the second constant of integration is a new constant, $$C_1$$. And $$k_m$$ here is the hillslope diffusivity that the course notes call $$k_\mathrm{hs}$$.
+
 ## Notes
 
 [PDF of the parabolic hilltop derivation from the above video](/assets/notes/parabolic_hilltops_derivation.pdf)
