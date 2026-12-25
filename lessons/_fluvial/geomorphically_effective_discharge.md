@@ -126,7 +126,7 @@ For most rivers, the flood performing the majority of the geomorphic work is the
 
 ## Self-formed channel geometries
 
-An astounding observation is that this 1--2-year flood fills most river channels precisely to **bankfull stage**. That is, river channels adjust their widths, depths, and slopes to accommodate this geomorphically effective flood.
+An astounding observation is that this 1--2-year flood fills most river channels to about **bankfull stage**. That is, river channels adjust their widths, depths, and slopes to accommodate this geomorphically effective flood.
 
 ***The fluvial landscape adjusts in response to its hydrological drivers.***
 
