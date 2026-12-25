@@ -14,7 +14,7 @@ author_profile: true
 
 ## Learning Goals
 
-* See the Darcy--Weisbach equation as analogous to the Chézy equation, but with the advantage of linking mean and shear velocities.
+* See the Darcy--Weisbach equation as the Chézy equation rearranged ($$C_f = 1/C_z^2$$), written so that it gives the bed shear stress from the mean flow velocity.
 
 ## Useful Equations
 
