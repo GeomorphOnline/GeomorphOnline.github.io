@@ -15,14 +15,14 @@ author_profile: true
 ## Learning Goals
 
 * Know what river discharge is and some basic methods for measuring it.
-* Recognize that stream gauging is typically a two-step process involving (1) measuring the height (stage) of the flow and (2) converting this stage into a discharge using either measurements and some understanding of flow mechanics.
+* Recognize that stream gauging is typically a two-step process involving (1) measuring the height (stage) of the flow and (2) converting this stage into a discharge using a rating curve, built from repeated discharge measurements and some understanding of flow mechanics.
 
 ## Videos
 
 ### Ways to measure river discharge
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/9MpyTopzon8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-*This lesson from Ohio University goes over the methods of stream gauging quite thoroughly! If you wonder why they are taking measurements at 20% and 80% of the flow depth, just wait to learn a bit about flow mechanics and the boundary-layer turbulent velocity profile given by the Law of the Wall.*
+*This lesson from Ohio University goes over the methods of stream gauging quite thoroughly! If you wonder why they are taking measurements at 20% and 80% of the flow depth, just wait to learn a bit about flow mechanics and the boundary-layer turbulent velocity profile given by the Law of the Wall. (You will derive it in the hydraulics problem set.)*
 
 ### How a USGS gauge works for measuring river stage
 
