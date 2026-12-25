@@ -45,7 +45,7 @@ Enjoy this classic video from [SAFL](https://www.safl.umn.edu/). Note that besid
 
 ### Sand and gravel transport in a rapid flow
 
-Recall that shear stress is proportional to $$\frac{\mathrm{d}u}{\mathrm{d}z}$$. Therefore, this high-velocity but shallow flow can exert significant shear stress on the bed and move sediment.
+Recall that shear stress is proportional to $$\frac{\mathrm{d}u}{\mathrm{d}z}$$. Therefore, this high-velocity but shallow flow, whose velocity goes from zero at the bed to a high value over a short distance, can exert significant shear stress on the bed and move sediment. Equivalently, $$\tau_b = \rho g h S$$ is large because the slope is steep.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lFh8u7xmzr0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
