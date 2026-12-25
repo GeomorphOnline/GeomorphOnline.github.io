@@ -68,7 +68,7 @@ This photo, taken from a cable car above the Río Pastaza, Ecuador illustrates a
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xYc85frV35k" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Rotate the frame away from me and towards the river, and be sure to select "1080p/HD" (at least until technology gets ahead of us). Much of the Mississippi River's course is alluvial, but the falls -- prior to their coverage with a concrete apron -- was a bedrock reach. Downstream of the falls, where I am recording, is mixed bedrock--alluvial, with bedrock islands sitting in a river with an alluvial bed. The rapids cross buried limestone blocks following the retreat of St. Anthony Falls. This photo is from a rare river drawdown, in which the lower St. Anthony lock and dam is open, in which we can observe this reach of river at its natural flow conditions.
+Rotate the frame away from me and towards the river, and be sure to select "1080p/HD" (at least until technology gets ahead of us). Much of the Mississippi River's course is alluvial, but the falls -- prior to their coverage with a concrete apron -- was a bedrock reach. Downstream of the falls, where I am recording, is mixed bedrock--alluvial, with bedrock islands sitting in a river with an alluvial bed. The rapids cross buried limestone blocks following the retreat of St. Anthony Falls. This video is from a rare river drawdown, in which the lower St. Anthony lock and dam is open, in which we can observe this reach of river at its natural flow conditions.
 
 ### Side channel of the St. Croix River, Wisconsin
 
