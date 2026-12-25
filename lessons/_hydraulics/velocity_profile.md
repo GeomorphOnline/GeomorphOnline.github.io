@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*Turbulent flow is characterized by eddies, which produce fluctuations in the velocity of the flow.*
+*No slip at the bed, free slip at the surface: the shape of a river's velocity profile.*
 
 ## Learning Goals
 
