@@ -33,12 +33,12 @@ author_profile: true
 * Alluvial rivers exist where the incoming sediment supply is greater than or equal to the quantity of sediments that the river moves downstream. Such rivers are ***transport limited*** -- but they may convert into bedrock streams if they incise down to rock, and to ***detachment-limited*** streams either when cutting down to rock or encountering a consolidated deposit (e.g., clay or glacial till).
 
 ![Conditions for bedrock vs. alluvial rivers](https://ars.els-cdn.com/content/image/1-s2.0-S0169555X15002263-gr6.jpg)
-*Conditions for bedrock vs. alluvial rivers, from [Ellen Wohl et al. (2015)](https://www-sciencedirect-com.ezp3.lib.umn.edu/science/article/pii/S0169555X15002263).*
+*Conditions for bedrock vs. alluvial rivers, from [Wohl (2015)](https://doi.org/10.1016/j.geomorph.2015.04.014).*
 
 ## Bedrock and alluvial sections of rivers
 
 ![Bedrock and alluvial river reaches](https://ars.els-cdn.com/content/image/1-s2.0-S0169555X15002263-gr2.jpg)
-*From [Ellen Wohl et al. (2015)](https://www-sciencedirect-com.ezp3.lib.umn.edu/science/article/pii/S0169555X15002263).*
+*From [Wohl (2015)](https://doi.org/10.1016/j.geomorph.2015.04.014).*
 
 Bedrock and alluvial sections of rivers can exist at many scales, from portions of a single river reach, to adjacent reaches of a river, to different portions of a drainage network. Note how these "real-world" cases are more complicated than the eroding bedrock mountains $$\rightarrow$$ low hills and valleys $$\rightarrow$$ coastal plain schematic that typical diagrams show for portions of a river. These bedrock and alluvial reaches evolve differently, with bedrock reaches producing fresh sediment through erosion and alluvial reaches more actively exchanging with biological and chemical processes and their surrounding ecosystems.
 
