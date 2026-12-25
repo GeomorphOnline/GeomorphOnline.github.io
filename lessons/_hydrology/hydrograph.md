@@ -48,7 +48,7 @@ From this, we can define discharge as:
 
 $$Q = \bar{u} A_c$$
 
-For simplicity, we often assume that river channels are approximately rectangular in cross section. This approximation quite often isn't as terrible as one might think: many rivers are ~20x as wide as they are deep, meaning that any variations in depth are quite subtle. Of course, this approximation is not used when precisely gauging the stream discharge, but it can be good enough for work to understand geomorphology.
+For simplicity, we often assume that river channels are approximately rectangular in cross section. This approximation quite often isn't as terrible as one might think: many rivers are ~20x as wide as they are deep, meaning that the banks add little to the wetted perimeter, and the hydraulic radius is close to the mean depth (within about 10% at 20:1). Of course, this approximation is not used when precisely gauging the stream discharge, but it can be good enough for work to understand geomorphology.
 
 $$A_c \approx b h$$,
 
