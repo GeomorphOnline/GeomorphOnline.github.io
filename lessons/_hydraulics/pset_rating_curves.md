@@ -34,7 +34,7 @@ Approximately rectangular. Units given in square brackets at the end of each bul
 * 50 m wide ($$b$$) [m]
 * 2 m deep (this is the bankfull flow depth, referred to in the notes as $$h_{bf}$$) [m]
 * Slope of 0.0005 ($$S$$) [--]
-* Sandy bed with bedforms; the combination of flow resistance against these and the individual sand grains gives a bed-roughness length $z_0 = 1$ mm (Law of the Wall) [mm]
+* Sandy bed with bedforms; the combination of flow resistance against these and the individual sand grains gives a bed-roughness length $z_0 = 2$ mm (Law of the Wall) [mm]
 * Median sand grain size $$D_{50}$$ = 0.5 mm. You may use this in place of the generic grain size, $$D$$, wherever it is requested. [mm]
 
 ### Floodplain characteristics
