@@ -37,7 +37,7 @@ When watching this video, try to think about what scales you see by following th
 
 ## Shear driving turbulent intensity
 
-Next, I want you to rewatch this video from the previous lecture. This time, the video will start at the comparison between the scenarios with  pay special attention to how fast the top plate moves in the cases with the lower and higher Reynolds numbers.
+Next, I want you to rewatch this video from the previous lecture. This time, the video will start at the comparison between the scenarios with lower and higher Reynolds numbers. Pay special attention to how fast the top plate moves in each case.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/e1TbkLIDWys?start=93" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <br/>
