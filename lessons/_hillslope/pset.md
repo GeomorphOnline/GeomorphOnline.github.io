@@ -173,7 +173,7 @@ Paste this data set in your desired spreadsheet program. You are ready to begin 
 
 * First, create a plot of your data as a set of x,z points (or as a continuous line, your choice.
 * Second, create a curve fit to this as a second-order polynomial
-* Third, note that the parabolic fit, strictly speaking, is only valid near the top of the hill. Consider trimming some of the river valleys and surrounding regions. I expect you to obtain a good fit regardless, and for the result to be relatively insensitive to this.
+* Third, note that the parabolic fit, strictly speaking, is only valid near the top of the hill. Consider trimming some of the river valleys and surrounding regions. I expect you to obtain a good fit regardless.
 
 **Your mission now** Once you have this fit, use it with the above equation to find the average erosion rate. For this, assume (as before), that $$k_h = 0.01$$ in units of meters and years. When considering the sign of your solution, recall that erosion is defined such that *down* is positive. (Right? Because otherwise it wouldn't be... eroding.)
 
