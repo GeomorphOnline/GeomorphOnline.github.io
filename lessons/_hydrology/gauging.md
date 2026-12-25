@@ -39,7 +39,7 @@ Oh, the Geography Men. Don't let the initial jingle fool you; these two guys do 
 
 ## US Geological Survey method for stream surveying and gauging
 
-The United States Geological Survey has an official way to measure flow within a stream cross section, which involves splitting the cross section into 20 smaller sections and measuring the velocity within each one to obtain the discharge.
+The United States Geological Survey has an official way to measure flow within a stream cross section, which involves splitting the cross section into about 25 to 30 smaller sections and measuring the velocity within each one to obtain the discharge.
 
 ![USGS gauging approach](https://prd-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/streamgage-graphics%20-%20Copy.jpg)
 
