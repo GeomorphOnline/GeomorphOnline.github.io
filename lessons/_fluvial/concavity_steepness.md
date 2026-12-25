@@ -132,7 +132,7 @@ This has the form of our very old friend from algebra, $$y = mx + b$$, with a $$
 
 ![Channel concavity](/assets/images/landscape-evolution/Wang2017_ESurf_Channel_Concavity.png)
 
-In the figure above, [Wang et al. (2017)](https://esurf.copernicus.org/articles/5/145/2017/) analyze the concavity and steepness of a river along the tectonically active California coast. Their "colluvial channel" here represents the hillslopes and associated processes of creep, landslide, and debris flow. These are logarithmic axes, and demonstrate how one would fit the slope and $$y$$ intercept to obtain $$-\theta$$ and $$k_s$$, respectively.
+In the figure above, [Wang et al. (2017)](https://esurf.copernicus.org/articles/5/145/2017/) analyze the concavity and steepness of a river along the tectonically active California coast. Their "colluvial channel" here represents the hillslopes and associated processes of creep, landslide, and debris flow. These are logarithmic axes, and demonstrate how one would fit the slope and $$y$$ intercept to obtain $$-\theta$$ and $$k_s$$, respectively. Note that "log" here is the natural logarithm, so the $$y$$ intercept (at $$A = 1$$ m<sup>2</sup>, far off the left of the plot) is $$\ln(k_s)$$: any base works, so long as you undo it with the same base.
 
 <br/>
 <br/>
