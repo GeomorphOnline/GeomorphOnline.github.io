@@ -62,8 +62,9 @@ Physical and Chemical Weathering enhance each other
 Weathering of bedrock creates “Regolith” – the layer of weathered material above unweathered bedrock. Regolith is formed *in situ*. The contact between regolith and unweathered bedrock is termed the “weathering front.”
 
 * Regolith production allows for the production of soil and subsequent soil development (*pedogenesis* is the specialized term for soil development: *pedo*: soil, *genesis*: creation)
-* When regolith production outpaces erosion, we call the landscape "weathering-limited"
-* When landscapes are **weathering-limited**, they can have thick accumulations of highly weathered regolith (saprolite) and highly developed **soils**.
+* When regolith production outpaces erosion, we call the landscape "transport-limited"
+* When landscapes are **transport-limited**, they can have thick accumulations of highly weathered regolith (saprolite) and highly developed **soils**.
+* When erosion can remove regolith faster than weathering produces it, we call the landscape "weathering-limited": soils are thin, and bare rock is common.
 * Saprolite = chemically altered (weathered), but in-place rock. Remains isovolumetric, but loses strength -- often due to removal of more easily-weathered minerals (and therefore their replacement with void -- pore -- space that may be filled with air or water). Therefore strength and cohesion of saprolite are greatly reduced when compared to the parent rock.
 
 ![Weathering in soils](/assets/images/soil/weathering.png)
