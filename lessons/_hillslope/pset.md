@@ -196,7 +196,7 @@ Compare the natural erosion rate to the 19th--20th century rate, and (in a few s
 
 ### (a) 10 points: Comparing slopes to the angle of repose
 
-Using the slope map that you built in Question 2, compute a binary raster based on slopes that are above the angle of repose (computed in Step 1). According to Byerlee's Law, most geological materials have frictional properties that are similar to sand ($$\mu$$ = 0.6). The best way to do this is by using the "Raster Calculator", built in to QGIS. Produce a map with a descriptive legend as your output. Brownie points (but no real points) if you decide to create a nice-looking map with overlays or do something creative with the QGIS map composer.
+Using the slope map that you built in Question 2, compute a binary raster based on slopes that are above the angle of repose (computed in Step 1). According to Byerlee's Law, most fractured rocks have frictional properties that are similar to sand or a bit stronger ($$\mu$$ = 0.6--0.85); clays are weaker. The best way to do this is by using the "Raster Calculator", built in to QGIS. Produce a map with a descriptive legend as your output. Brownie points (but no real points) if you decide to create a nice-looking map with overlays or do something creative with the QGIS map composer.
 
 ### (b) 5 points: Topographic observations
 
