@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*Rigorous derivation of turbulent mixing (Prandtl) and the boundary-layer fluid-velocity profile.*
+*Derivation of turbulent mixing (Prandtl's mixing-length theory) and the boundary-layer fluid-velocity profile.*
 
 ## Learning Goals
 
