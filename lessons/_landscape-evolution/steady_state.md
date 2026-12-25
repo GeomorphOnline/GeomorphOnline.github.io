@@ -36,7 +36,7 @@ Under a condition of no uplift ($$U=0$$), we obtain:
 
 $$K A^m S^n = k_h \frac{\partial^2 z}{\partial x^2}$$
 
-If there is any fluvial erosion at all, both sides of the equation will be positive. If the left-hand side of the equation is positive, it means that all hilltops will be **concave** -- there will be no round hills in this landscape! This is an unstable situation because there is no way to go from one drainage basin to another without creating at least a small, convex hilltop.
+If there is any fluvial erosion at all, both sides of the equation will be positive. If the left-hand side of the equation is positive, the right-hand side must be positive too, and the whole surface will be **concave-up** -- there will be no round hills in this landscape! This is an impossible situation because there is no way to go from one drainage basin to another without creating at least a small, convex hilltop.
 
 In nature, steady-state landscapes **do not exist without uplift**. Therefore, all river incision in a tectonically quiescent area (such as Minnesota and Wisconsin) is ***transient*** -- that is, out of steady state. This means that rivers are gradually carving into plateaus and reducing the overall elevation of the whole region, and will (if given enough time) eventually reduce it to a set of low, nondescript hills surrounded by lowland river valleys. However, significant topographic relief in regions of Africa and Brazil that have been tectonically inactive for hundreds of millions of years show that this process can be quite slow.
 
