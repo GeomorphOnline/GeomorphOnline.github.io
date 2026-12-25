@@ -12,7 +12,7 @@ author_profile: true
 
 ## Learning Goals
 
-* Know what SRTM is, and that it revolutionized our knowledge of Earth's topography when it was flow on the Space Shuttle Endeavor in 2000.
+* Know what SRTM is, and that it revolutionized our knowledge of Earth's topography when it was flown on the Space Shuttle Endeavour in 2000.
 * Understand how LiDAR works, know what it is, and learn how it gives us information about Earth's surface and topography.
 
 ## Shuttle Radar Topography Mission (SRTM)
