@@ -16,7 +16,7 @@ author_profile: true
 
 * Rounded hilltops are the rule in nature.
 * Derive how this is consistent with hillslope diffusion.
-* Gain intuition for how hills steepen with higher river incision rates and lower diffusivity (erodibility).
+* Gain intuition for how hills steepen with higher river incision rates and lower hillslope diffusivity.
 * Gain practice in separating variables to solve differential equations.
 
 ## Videos
