@@ -255,6 +255,8 @@ $$l_{bw} = \frac{\Delta h}{S},$$
 
 where $$\Delta h$$ is the difference in stage, for the same discharge, before and after the levees are built.
 
+This is a minimum estimate: upstream, the raised water surface curves smoothly back down to the old one rather than meeting it in a kink, so its influence extends somewhat farther.
+
 ***Old text: this is more work. You can do this, but need not:***
 *Using the two rating curves that you plotted together in Part B, calculate and plot the distance upstream over which you expect water levels to increase as a result of the levees (i.e, the backwater length) on the $$y$$ axis, and the river discharge on the $$x$$ axis. Comment on this plot and its implications for river management; you may use the ProPublica material as a guide.*
 
