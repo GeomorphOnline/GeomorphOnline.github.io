@@ -38,7 +38,7 @@ The spring constant wraps (heh!) together many different variables.
 * How thick is the wire? Thicker wires are stiffer.
 * What is the material? Different materials have different rigidities.
 
-One of the reasons that we study springs in physics -- arguably, the main reason -- is because they are such a good analogy to elastic materials in general. But in order to understand the material properties, we want to strip away these questions of length and wire width. So therefore, we do two things:
+One of the reasons that we study springs in physics -- arguably, the main reason -- is because they are such a good analogy to elastic materials in general. But in order to understand the material properties, we want to strip away these questions of length and wire width. (From here on, think of a straight wire being stretched rather than a coil: a coil stretches by twisting its wire, which brings in a different modulus.) So therefore, we do two things:
 1. We normalize deformations to the length, $l$, of the spring. This removes the effect of the spring length.
 2. We normalize by the cross-sectional area of the material. This removes the effect of the wire thickness.
 
