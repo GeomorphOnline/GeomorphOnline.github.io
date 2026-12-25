@@ -32,6 +32,7 @@ Part of this video is about visualizing vegetation with multiple laser returns. 
 Places to download airborne LiDAR data include:
 * [OpenTopography](https://opentopography.org/), which hosts an incredible wealth of research-quality LiDAR data. Their [interactive map download portal](https://portal.opentopography.org/datasets) shows all hosted data sets.
 * [MnTopo](http://arcgis.dnr.state.mn.us/maps/mntopo/), the state of Minnesota's airborne LiDAR topography visualization and download center
+* [The National Map](https://apps.nationalmap.gov/downloader/), the USGS portal for its 3D Elevation Program (3DEP) LiDAR and elevation models across the United States
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
