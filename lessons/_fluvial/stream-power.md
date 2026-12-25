@@ -73,7 +73,9 @@ Here, $$k_\epsilon$$ provides an erosional efficiency. It increases as more ener
 
 By applying relationships to relate river discharge to drainage-basin area and channel width to river discharge (and hence, also to drainage-basin area), I provide a derivation of the common form of the stream-power law:
 
-$$\dot{\varepsilon} = k A^m S^n.$$
+$$\dot{\varepsilon} = K A^m S^n.$$
+
+For unit stream power, $$n = 1$$ and $$m \approx 0.5$$. $$K$$ then has units of m<sup>1-2m</sup> per unit time, which is why its units change with $$m$$.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/erlhgz3kc80" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
