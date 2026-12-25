@@ -15,7 +15,7 @@ author_profile: true
 ## Learning Goals
 
 * Learn about the assumptions of steady and uniform flow and what they mean
-* Know how to compute a backwater length and that this is the zone in which the steady, uniform flow assumption does not apply
+* Know how to compute a backwater length and that this is the zone in which the uniform-flow assumption does not apply
 
 ## Steady, uniform flow computer-graphics illustration
 
