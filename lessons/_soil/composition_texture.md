@@ -45,6 +45,8 @@ From USGS Open-File Report 2006-1195: Typos for sizes: 33.1 mm --> 38.1 mm; 0.54
 * Silt is larger than clay but smaller than 1/16 mm (62.5 μm)
 * Sand is larger than silt but smaller than 2 mm
 
+Soil scientists draw two of these lines differently. The USDA texture triangle above defines clay as smaller than 2 μm, silt as 2–50 μm, and sand as 50 μm to 2 mm.
+
 Beyond sand is gravel, which comprises pebbles, cobbles, and boulders. These are not part of the soil classification, but are important to geomorphology.
 
 ## Video: Field Soil Classification
