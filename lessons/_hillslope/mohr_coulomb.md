@@ -28,6 +28,6 @@ The approach used here, in which I compare driving (weight, slope) and resisting
 
 ## Notes
 
-[This is the final copy of the filled-in course notes, including the second half of what was covered in hillslopes.](/assets/notes/02_03_Hillslopes.pdf)
+[These are the typeset course notes for the whole hillslope unit, including the second half of what was covered in hillslopes (the same PDF as on the introduction page).](/assets/notes/02_03_Hillslopes.pdf)
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
