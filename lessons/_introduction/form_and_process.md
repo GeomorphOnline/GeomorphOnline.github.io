@@ -30,9 +30,9 @@ author_profile: true
 
 ### Form, process, and another point of view on introducing geomorphology
 
-This short introductory video by [Peter Knight](https://www.keele.ac.uk/gge/ourpeople/peterknight/) of Keele University gives some quick examples of how landforms and the processes that shape them are connected.
+This short introductory video by [Peter Knight](https://www.keele.ac.uk/lifesci/ourpeople/peterknight/) of Keele University gives some quick examples of how landforms and the processes that shape them are connected.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_ijoXMcS1XI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Watch the video on YouTube](https://www.youtube.com/watch?v=_ijoXMcS1XI) (its owner does not allow it to be embedded here).
 
 ## Examples of linked form and process, with feedbacks
 
