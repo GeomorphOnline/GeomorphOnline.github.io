@@ -1,5 +1,5 @@
 ---
-topic: hydraulics
+topic: fluvial
 
 title: "Problem Set: River incision, tectonics, and landscape evolution"
 layout: single
