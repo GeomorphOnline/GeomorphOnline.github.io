@@ -44,7 +44,7 @@ Although there are many names for landforms, these **two generalized landforms**
 
 ### Hillslopes
 
-The world's land surface that is not beneath ice or water and is not part of a channel can be defined as a **hillslope**. These can range from nearly flat-lying plains to steep mountainsides. They may be modified by soil creep, aeolian (wind-forced) erosion and deposition, and mass-wasting processes (e.g., landslides).
+The world's land surface that is not beneath ice or water and is not part of a channel can be defined as a **hillslope**. These can range from nearly flat-lying plains to steep mountainsides. They may be modified by soil creep (including stirring by roots and burrowing animals), rain splash and sheetwash, aeolian (wind-forced) erosion and deposition, and mass-wasting processes (e.g., landslides).
 
 ### Channels
 
