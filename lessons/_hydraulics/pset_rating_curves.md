@@ -185,7 +185,7 @@ Consider the floodplain to be covered in thick enough vegetation that no signifi
 
 ### Part B
 
-Next, on another set of axes, plot the relative proportion of time that the river is at a certain flood stage (*y* axis) vs. water discharge (*x* axis). To represent the relative proportion of time that the river is at a certain flood stage in a simple way, we can just use the reciprocal of the flow return period ($$1/P_R$$). I write *relative* because this is not normalized to anything meaningful, but can help us to compare the frequency of one flow to another in this time series.
+Next, on another set of axes, plot the relative proportion of time that the river is at a certain flood stage (*y* axis) vs. water discharge (*x* axis). To represent the relative proportion of time that the river is at a certain flood stage in a simple way, we can just use the reciprocal of the flow return period ($$1/P_R$$), which is the annual probability that a flood at least this large occurs. (Strictly, the frequency of floods *of* a given size is the derivative of $$1/P_R$$ with respect to $$Q$$; for the flood-frequency curve given above, this derivative is proportional to $$1/P_R$$ itself, so the peak you find below does not change.) I write *relative* because this is not normalized to anything meaningful, but can help us to compare the frequency of one flow to another in this time series.
 
 ### Part C
 
