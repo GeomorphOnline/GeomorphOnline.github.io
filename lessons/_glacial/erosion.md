@@ -103,7 +103,7 @@ The ice-bed interface is also important in determining how a glacier will behave
 ### Cold vs Warm Bed
 A **cold ice-bed interface** is frozen to its bed, so the ice cannot slide over it. The ice still flows, but only by deforming internally. This inhibits basal sliding and, as a result, glacial erosion.
 
-A **warm ice-bed interface** can allow for subglacial water to build up between the ice and the bed, acting essentially as a lubricant to allow the ice to flow more easily and rapidly. Too much water at the bed will allow the glacier to flow so quickly that erosion is diminished. However, with the right balance of subglacial water, a glacier is able to flow at a pace that maximizes glacial erosion. Subglacial water also plays a major role in a glacier's hydrology (something we won't get into in too much detail here, but a very interesting topic!).
+A **warm ice-bed interface** can allow for subglacial water to build up between the ice and the bed, acting essentially as a lubricant to allow the ice to flow more easily and rapidly. Too much water at the bed lifts the ice partly off of it: the glacier slides quickly, but the ice and the rock fragments it carries press only lightly on the bed, so erosion is diminished. However, with the right balance of subglacial water, a glacier is able to slide quickly while still pressing debris against its bed, which maximizes glacial erosion. Subglacial water also plays a major role in a glacier's hydrology (something we won't get into in too much detail here, but a very interesting topic!).
 
 ![Perito Moreno_side](/assets/images/glacial/PeritoMoreno_side.JPG)
 >A picture of the side of the Perito Moreno glacier. Water flowing along and underneath the ice allows for faster glacial sliding rates.
