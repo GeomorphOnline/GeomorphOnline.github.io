@@ -39,7 +39,7 @@ This "ternary diagram", so named because it has three sides and hence compares t
 "Clay", "silt", and "sand" are defined by grain size. The Wentworth (1922) grain-size scale codifies common words describing sizes of grains into quantified size ranges.
 
 ![Wentworth Grain-size chart](https://upload.wikimedia.org/wikipedia/commons/a/a0/Wentworth_scale.png)
-From USGS Open-File Report 2006-1195: Typos for sizes: 33.1 mm --> 38.1 mm; 0.545 mm --> .594 mm
+From USGS Open-File Report 2006-1195: Typos for sizes: 33.1 mm --> 38.1 mm; 0.545 mm --> .595 mm
 
 * Clay is smaller than 1/256 mm (~4 μm)
 * Silt is larger than clay but smaller than 1/16 mm (62.5 μm)
