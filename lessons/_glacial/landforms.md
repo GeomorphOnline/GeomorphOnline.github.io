@@ -73,7 +73,7 @@ As a glacier flows, any part of the surrounding environment that touches the ice
 ![Trimline](/assets/images/glacial/Trimline.png)
 >A trimline on the valley wall of Perito Moreno Glacier. Notice how the line can be traced far up the valley. This picture was taken as our team stopped for a break during our hike up the ablation area of Perito Moreno. This part of our fieldwork was focused on installing weather stations to monitor climate close to the glacier. You can see some of the equipment from this strapped to our bags.
 
-Glaciers are often comprised of many bodies of ice coming together. These **tributary glaciers** or smaller ice bodies feeding into a larger glacier, can often leave behind unique landforms. A **hanging valley** is a former tributary glacier valley that is eroded into the upper part of a broad glacier valley.
+Glaciers are often comprised of many bodies of ice coming together. These **tributary glaciers** or smaller ice bodies feeding into a larger glacier, can often leave behind unique landforms. A **hanging valley** is a former tributary glacier valley whose floor sits high above the floor of the main valley that it joins. The large trunk glacier carried more ice and cut its valley deeper than the smaller tributary glacier did, so when the ice melts, the tributary valley is left hanging, often with a waterfall at its mouth.
 
 ![Hanging Valley](/assets/images/glacial/HangingValley.png)
 >An image of modern tributary glaciers and a hanging valley near Mount Fitz Roy. This valley was once occupied by a glacier and has been carved into the mountain by glacial erosion. What remains today is a higher valley connected to the larger glacial valley below.
