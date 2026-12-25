@@ -35,7 +35,7 @@ Base-level fall and rise are all about the relative elevations of the channel wi
 * Tectonic uplift of a block causes *relative* base-level fall at its outlet.
 * Tectonic (or otherwise-caused) subsidence of a block causes *relative* base-level rise.
 
-(Subsidence can occur for reasons including the compaction of sediments, water/hydrocarbon extraction, thermal contraction of the underlying crust. Uplift typically occurs just via tectonic drivers -- but there is no fundamental reason that it should be limited to just this.)
+(Subsidence can occur for reasons including the compaction of sediments, water/hydrocarbon extraction, thermal contraction of the underlying crust. Uplift typically occurs via tectonic drivers, but it can also come from isostatic rebound after ice sheets melt or after erosion removes mass from the crust.)
 
 ### Base-level fall
 
