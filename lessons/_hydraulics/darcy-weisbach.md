@@ -10,7 +10,7 @@ author: Andrew Wickert
 author_profile: true
 ---
 
-*The Darcy--Weisbach Friction Factor relates shear velocity to mean flow velocity.*
+*A friction coefficient, $$C_f$$, relates shear velocity to mean flow velocity; the Darcy--Weisbach friction factor is $$f = 8 C_f$$.*
 
 ## Learning Goals
 
@@ -32,7 +32,7 @@ $$\bar{u} = \frac{1}{\sqrt{C_f}} u_\tau$$
 
 [Flow mechanics PDF](/assets/notes/05_Flow.pdf)
 
-## The Darcy--Weisbach Equation and Friction Factor, $$C_f$$
+## The Darcy--Weisbach Equation and the Friction Coefficient, $$C_f$$
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/rhVyWRdH_Ck" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

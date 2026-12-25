@@ -86,7 +86,7 @@ $$\tau_b^* = \frac{\tau_b}{\left(\rho_s - \rho\right) g D}.$$
 
 Here, $$\rho_s = 2650$$ kg m<sup>-3</sup> is sediment (i.e., quartz) density, $$\rho = 1000$$  kg m<sup>-3</sup> is water density, and $$D$$ is sediment grain size, for which you can use the $$D_{50}$$ value.
 
-$$C_f$$ is the Darcy--Weisbach friction factor. It varies with flow depth, but for the sake of not getting too bogged down in equations and being able to focus on the core concepts here, I have calculated $$C_f = 0.05$$ to be a reasonable (and very convenient!) estimate.
+$$C_f$$ is a dimensionless friction coefficient ($$C_f = f/8$$, where $$f$$ is the Darcy--Weisbach friction factor). It varies with flow depth, but for the sake of not getting too bogged down in equations and being able to focus on the core concepts here, I have calculated $$C_f = 0.05$$ to be a reasonable (and very convenient!) estimate.
 
 $$\tau_b^* $$ provides a good demonstration of why we nondimensionalize. Conceptually, extra shear stress pushes on the grains and increases the possibility that they be entrained in the flow. On the other hand, grains that are heavier -- which scales with their submerged density ($$\rho_s - \rho$$), diameter ($$D$$), and the gravitational acceleration ($$g$$) -- are more stable. Thus one can also view $$\tau_b^* $$ as:
 
