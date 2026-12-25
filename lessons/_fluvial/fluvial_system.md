@@ -67,7 +67,7 @@ Notes:
 3. Again, "energy" $$\rightarrow$$ shear stress
 
 As an aside, the three types of deltas noted are built by different dominant processes:
-* Arcuate/Fan and Cuspate: waves
+* Arcuate/Fan and Cuspate: waves (arcuate deltas, such as the Nile, are built by a mix of river and waves)
 * Bird's Foot: fluvial
 * Other deltas may be built in a way that is dominated by tidal sediment transport; an example is the Ganga--Brahmaputra
 
