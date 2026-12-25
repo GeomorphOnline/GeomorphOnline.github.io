@@ -20,7 +20,7 @@ author_profile: true
 
 ## River discharge
 
-River discharge is the sum of all water inputs (precipitation) and outputs (evapotranspiration), together with the release of water from storage (groundwater exfiltration, snowmelt) and its uptake into storage (groundwater infiltration, snow and ice accumulation), that have occurred in the catchment feeding a particular point along a river. Such a point, for example, could occur somewhere in the basin below. If this point is at the outlet of the basin, it is equal to the $$Q$$ shown at the right:
+River discharge is the sum of all water inputs (precipitation) and outputs (evapotranspiration), together with the release of water from storage (groundwater exfiltration, snowmelt) and its uptake into storage (groundwater infiltration, snow and ice accumulation), that have occurred in the catchment feeding a particular point along a river. Such a point, for example, could occur somewhere in the basin below. If this point is at the outlet of the basin, it is equal to the discharge of the river, $$Q$$, as it leaves the basin at the right:
 
 ![Catchment and river discharge](/assets/images/hydrology/watershed_inputs_outputs.png)
 
@@ -28,9 +28,9 @@ River discharge is the sum of all water inputs (precipitation) and outputs (evap
 
 Recall that in a time-averaged sense that river discharge can be given by:
 
-$$Q = P - ET - \Delta S$$
+$$Q = P - ET - \frac{\Delta S}{\Delta t}$$
 
-where $$Q$$ is river discharge, $$P$$ is precipitation, $$ET$$ is evapotranspiration, and $$\Delta S$$ is change in storage within the watershed (e.g., in groundwater or snowpack). Recall that all of these input values are summed across the entire area ($A$) of the drainage basin (= catchment, = watershed) draining to the point of interest (e.g., where there is a stream gauge that can measure discharge).
+where $$Q$$ is river discharge, $$P$$ is precipitation, $$ET$$ is evapotranspiration, and $$\Delta S / \Delta t$$ is the rate of change in storage within the watershed (e.g., in groundwater or snowpack). Recall that all of these input values are summed across the entire area ($A$) of the drainage basin (= catchment, = watershed) draining to the point of interest (e.g., where there is a stream gauge that can measure discharge).
 
 Within the physical stream, river discharge can be defined as the mean velocity of the flow traveling through a cross section of river times the cross-sectional area of the river:
 
